@@ -1,3 +1,11 @@
-Core user characteristics: college students and the workplace, focusing on time management, and having a habit of using mobile apps
-Rigidity requirement: Simple and easy-to-use focus time function, motivating elements
-Typical scenarios and product core functions: Users improve efficiency, receive rewards, and achieve better rankings by setting focus time
+Target users: students (mainly college students) & workers & job seekers
+
+User portrait: Have the habit of using mobile apps, and are anxious about internal friction because they pay attention to time management and want to improve their own efficiency but have poor self-control
+
+Product concept: a time management tool designed based on WeChat mini programs, combined with farm animal elements, to cultivate users' concentration
+
+Rigid requirements of users: Easy-to-use focus time setting function, positive feedback motivation and interaction, and cultivate concentration
+
+Typical scenario and product feature: Users are motivated to be more productive by setting focus time. How to do it: Click the start button to select a time period and select a lamb (there are different lambs to choose from, but only lambs). Tap Confirm to enter Focus mode and start the countdown. Within the countdown range, switch the program to the background and exit the program, and the lamb will not be able to reach the farm. After the focus time is fully passed, the countdown will stop and the lamb will appear on the farm, where the lamb can interact vividly with the user. The more farm animals you get, the more coins you get, and the more coins you can unlock. Users can also share their farms and see their WeChat friend rankings.
+
+Competitive advantage: concise and clear UI interface, simple and easy-to-understand operation and function, low learning cost for users, cute farm animal elements, and strong sense of interaction.
