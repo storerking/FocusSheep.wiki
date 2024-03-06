@@ -15,15 +15,16 @@ Competitive advantage: concise and clear UI interface, simple and easy-to-unders
 
 
 Group members:
-Ye Wang
 
-Yutong Wang
+Ye Wang(UI designer)
 
-Yunfei Shang
+Yutong Wang(Project manager)
 
-Zijin Wu
+Yunfei Shang(Application developer)
 
-Shaoyi Zong
+Zijin Wu(Application developer)
 
-Yukun Su
+Shaoyi Zong(Project manager)
+
+Yukun Su(Application developer)
 
