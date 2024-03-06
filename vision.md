@@ -14,15 +14,15 @@ Typical scenario and product feature: Users are motivated to be more productive 
 Competitive advantage: concise and clear UI interface, simple and easy-to-understand operation and function, low learning cost for users, cute farm animal elements, and strong sense of interaction.
 
 
-ye wang
+Ye Wang
 
-yutong wang
+Yutong Wang
 
-yunfei shang
+Yunfei Shang
 
-zijin wu
+Zijin Wu
 
-shaoyi zong
+Shaoyi Zong
 
-yukun su
+Yukun Su
 
