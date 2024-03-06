@@ -9,6 +9,8 @@ Rigid requirements of users: Easy-to-use focus time setting function, positive f
 Typical scenario and product feature: Users are motivated to be more productive by setting focus time. How to do it: Click the start button to select a time period and select a lamb (there are different lambs to choose from, but only lambs). Tap Confirm to enter Focus mode and start the countdown. Within the countdown range, switch the program to the background and exit the program, and the lamb will not be able to reach the farm. After the focus time is fully passed, the countdown will stop and the lamb will appear on the farm, where the lamb can interact vividly with the user. The more farm animals you get, the more coins you get, and the more coins you can unlock. Users can also share their farms and see their WeChat friend rankings.
 
 Competitive advantage: concise and clear UI interface, simple and easy-to-understand operation and function, low learning cost for users, cute farm animal elements, and strong sense of interaction.
+
+
 ye wang
 yutong wang
 yunfei shang
