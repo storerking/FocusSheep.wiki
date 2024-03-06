@@ -1,4 +1,4 @@
-project name:Sheep and Time
+Project name:Sheep and Time
 
 
 Target users: students (mainly college students) & workers & job seekers
@@ -14,6 +14,7 @@ Typical scenario and product feature: Users are motivated to be more productive 
 Competitive advantage: concise and clear UI interface, simple and easy-to-understand operation and function, low learning cost for users, cute farm animal elements, and strong sense of interaction.
 
 
+Group members:
 Ye Wang
 
 Yutong Wang
