@@ -1,5 +1,6 @@
 Project name:Sheep and Time
 
+Market slogan:_**Focus fine, with Sheep and Time!!!**_
 
 Target users: students (mainly college students) & workers & job seekers
 
