@@ -1,5 +1,3 @@
-**_It seems that there are some problems when we tried to submit our screenshot , so we created a table_**
-
 Definition of Sucess:
 
 User engagement: Daily Active Users (DAU): A successful applet should have a high number of daily active users, reflecting the continued interest and frequency of use of the app.
@@ -20,15 +18,15 @@ User experience: interface Ease of use score: Through user feedback or regular u
 
 Bug reports and repair speed: Timely repair of bugs in the mini program to ensure smooth user experience
 
-Sucess Slide:
+Sucess Slider:
 
-|  |  |
-|--|--|
-| deliver on time | 3 |
-| user satisfaction | 4 |
-| project completion | 4 |
-| team satisfaction | 3 |
-| product fuctional effect | 4 |
-| product profitability | 2 |
-| product development cost | 1 |
+|  | 1 | 2 | 3 | 4 | 5 |
+|--|---|---|---|---|---|
+| User satisfaction |  |  |  | ! |  |
+| Project completion |  |  |  | ! |  |
+| Team satisfaction |  |  | ! |  |  |
+| Product functional effect |  |  |  | ! |  |
+| Product profitability |  | ! |  |  |  |
+| product development cost | ! |  |  |  |  |
+| deliver on time |  |  | ! |  |  |
 
