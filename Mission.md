@@ -7,4 +7,5 @@ Team Mission
 6. Submit program related information, publish the program and wait for review (7-15 working days)
 7. Testers conduct testing and experience user feedback (1-2 weeks)
 8. All members will fine tune the program based on user feedback (1-2 weeks)
+
 Simultaneous execution of 1, 2, and 3, and simultaneous execution of 3 and 4
