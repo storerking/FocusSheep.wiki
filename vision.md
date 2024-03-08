@@ -10,7 +10,7 @@ Product concept: a time management tool designed based on WeChat mini programs, 
 
 Rigid requirements of users: Easy-to-use focus time setting function, positive feedback motivation and interaction, and cultivate concentration
 
-Typical scenario and product feature: Users are motivated to be more productive by setting focus time. How to do it: 
+_Typical scenario and product feature: Users are motivated to be more productive by setting focus time. How to do it:_ 
 
 1.Click the start button to select a time period (or the user can set a time period himself/herself) and select a sheep (there are different lambs to choose from, but only lambs can be chosen, more animals will be discovered after you gain enough coins). 
 
