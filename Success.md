@@ -18,45 +18,27 @@
 
 **Sucess Slide:**
 
-<table>
-<tr>
-<th>
+|  |  |
+|--|--|
+| deliver on time | 3 |
+| user satisfaction | 4 |
+| project completion | 4 |
+| team satisfaction | 3 |
+| product fuctional effect | 4 |
+| product profitability | 2 |
+| product development cost | 1 |
 
-</th>
-<th>
 
-</th>
-</tr>
-<tr>
-<td>deliver on time</td>
-<td>3</td>
-</tr>
-<tr>
-<td>user satisfaction</td>
-<td>4</td>
-</tr>
-<tr>
-<td>project completion</td>
-<td>4</td>
-</tr>
-<tr>
-<td>team satisfaction</td>
-<td>3</td>
-</tr>
-<tr>
-<td>product fuctional effect</td>
-<td>4</td>
-</tr>
-<tr>
-<td>product profitability</td>
-<td>2</td>
-</tr>
-<tr>
-<td>product development cost</td>
-<td>
+Group Member:
 
-1
-</td>
-</tr>
-</table>
+Yutong Wang
 
+Ye Wang
+
+Yunfei Shang
+
+Zijin Wu
+
+Yukun Su
+
+Shaoyi Zong
