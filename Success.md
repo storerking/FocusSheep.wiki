@@ -2,33 +2,61 @@
 
 **Definition of Sucess:**
 
-User engagement: Daily Active Users (DAU): A successful applet should have a high number of daily active users, reflecting the continued interest and frequency of use of the app.
+1.Delivery on time: The project is released and launched on WeChat mini program as planned, ensuring the completion of development and testing work within the scheduled time
 
-User retention: User retention refers to the degree to which users remain engaged with the app over a period of time. High retention indicates the user's sense of value and loyalty to the app.
+2\. User satisfaction: Obtain positive feedback and evaluation from users, and they are satisfied with the UI interface, interaction system, farm incentive system, and focus mode of the project.
 
-Task completion rate: Evaluate the extent to which the mini program actually contributes to the user's time management goals by tracking whether the tasks set by the user are completed.
+3.Project completion: All basic functions of the project have been successfully completed according to the plan, and some bonus functions can be completed as well
 
-Task completion Time: Measure the time it takes the user to complete the task to ensure that the mini program is truly improving efficiency.
+4.Team satisfaction: Team members have good cooperation and communication during the project process, and the team is highly satisfied with the product
 
-Fun and Entertaining:
+5\. Product functional effect: The product effectively helps users improve their focus and time management abilities, and users cultivate their focus through the use of the product
 
-Number of interactions with game elements: Count the number of interactions users have in the Lamb farm to assess the attractiveness of the entertainment elements in the mini program
+6\. Product profitability: Products achieve profitability through advertising
 
-User feedback and comments: Collect specific feedback from users on the fun and entertainment of the mini program, understand which elements are popular, and what needs to be improved the sense of achievement and reward system: Number of achievements obtained: Record the number of achievements obtained by users in the mini program to understand the user's pursuit of a sense of accomplishment and satisfaction reward claim rate: Statistics the proportion of users who actually receive rewards after completing tasks to evaluate the attractiveness and effectiveness of the reward mechanism
-
-User experience: interface Ease of use score: Through user feedback or regular user experience surveys, users can obtain quantitative ratings on the usability of the mini program interface
-
-Bug reports and repair speed: Timely repair of bugs in the mini program to ensure smooth user experience
+7\. Product development cost: Control product development costs within a reasonable range, minimize development costs while ensuring quality, and ensure return on investment
 
 **Sucess Slide:**
 
-|  |  |
-|--|--|
-| deliver on time | 3 |
-| user satisfaction | 4 |
-| project completion | 4 |
-| team satisfaction | 3 |
-| product fuctional effect | 4 |
-| product profitability | 2 |
-| product development cost | 1 |
+<table>
+<tr>
+<th>
+
+</th>
+<th>
+
+</th>
+</tr>
+<tr>
+<td>deliver on time</td>
+<td>3</td>
+</tr>
+<tr>
+<td>user satisfaction</td>
+<td>4</td>
+</tr>
+<tr>
+<td>project completion</td>
+<td>4</td>
+</tr>
+<tr>
+<td>team satisfaction</td>
+<td>3</td>
+</tr>
+<tr>
+<td>product fuctional effect</td>
+<td>4</td>
+</tr>
+<tr>
+<td>product profitability</td>
+<td>2</td>
+</tr>
+<tr>
+<td>product development cost</td>
+<td>
+
+1
+</td>
+</tr>
+</table>
 
