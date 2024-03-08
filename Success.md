@@ -19,3 +19,13 @@ User experience: interface Ease of use score: Through user feedback or regular u
 Bug reports and repair speed: Timely repair of bugs in the mini program to ensure smooth user experience
 
 Sucess Slider:
+
+|  |  |  |  |  |  |
+|--|--|--|--|--|--|
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+
