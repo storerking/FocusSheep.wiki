@@ -9,3 +9,10 @@ Team Mission
 8. All members will fine tune the program based on user feedback (1-2 weeks)
 
 Simultaneous execution of 1, 2, and 3, and simultaneous execution of 3 and 4
+
+Yutong Wang
+Ye Wang
+Yunfei Shang
+Zijin Wu
+Yukun Su
+Shaoyi Zong
