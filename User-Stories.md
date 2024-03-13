@@ -1,6 +1,18 @@
+**Level system** 
+
+As a user who wants to cultivate focus, I may want to exit the program and use other applications while disabling my phone while successfully focusing while using this product 
+
+Acceptance Criteria:
+
+1. There are a total of 10 opportunities for users to exit the program at their initial level
+2. When the user's total focus time reaches a certain amount of time, their level will increase, and each level increase will give them the opportunity to exit the program
+3. The backend will record the total duration of user focus and the number of times the user exits the program 
+
+   Size: M
+
 **Settlement screen and focus mode**
 
-As a user who wants to cultivate focus, I want to control the amount of time I use my phone for a certain period of time. I want to check the time when I disabled my phone and ensure that it does not affect the normal use of functions during this period 
+As a user who wants to cultivate focus, I want to control the amount of time I use my phone for a certain period of time. I want to check the time when I disabled my phone and ensure that it does not affect the normal use of functions during this period
 
 Acceptance Criteria:
 
