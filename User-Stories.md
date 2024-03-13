@@ -1,6 +1,6 @@
 **User stories**
 
-**Animal element achievement and money system**
+**Animal element ,achievement and money system**
 
 As a user, I often give up due to a lack of motivation and interaction, which makes it difficult for me to stay focused. I hope to earn some coins based on my focus time, and achieving a certain focus time can lead to some achievements. These coins and achievements can unlock more interactive and motivational elements such as small animals.
 
