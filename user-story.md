@@ -6,6 +6,7 @@ Acceptance criteria
 3. Users can enter the farm and interact with the animals.
 4. The background can record the user's focus time, as well as gold coins and existing small animals.
 Size：L
+
 user story 2
 
 user story 3
