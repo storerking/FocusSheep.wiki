@@ -2,17 +2,17 @@
 
 **Animal element achievement and money system**
 
- As a user, I often give up due to a lack of motivation and interaction, which makes it difficult for me to stay focused. I hope to earn some coins based on my focus time, and achieving a certain focus time can lead to some achievements. These coins and achievements can unlock more interactive and motivational elements such as small animals. 
+As a user, I often give up due to a lack of motivation and interaction, which makes it difficult for me to stay focused. I hope to earn some coins based on my focus time, and achieving a certain focus time can lead to some achievements. These coins and achievements can unlock more interactive and motivational elements such as small animals.
 
 Acceptance criteria
 
-1.When the focus duration ends, at the current user level, if the user fully follows the requirements for focus (such as not exiting the mini program midway or switching to the background), the small animal can smoothly enter the farm. Otherwise, small animals will not be able to enter the farm 
+1.When the focus duration ends, at the current user level, if the user fully follows the requirements for focus (such as not exiting the mini program midway or switching to the background), the small animal can smoothly enter the farm. Otherwise, small animals will not be able to enter the farm
 
-2.When the accumulated focus reaches a certain amount, different achievements will be unlocked and corresponding picture guides will be obtained (there will be hidden storylines). Achievements can be exchanged for a certain amount of gold coins and unlock new small animals (there will be hidden animals). 
+2.When the accumulated focus reaches a certain amount, different achievements will be unlocked and corresponding picture guides will be obtained (there will be hidden storylines). Achievements can be exchanged for a certain amount of gold coins and unlock new small animals (there will be hidden animals).
 
-3\. Users can interact with small animals when entering the farm. 
+3\. Users can interact with small animals when entering the farm.
 
-4\. The backend can record the user's focus time, coins, and existing small animals. 
+4\. The backend can record the user's focus time, coins, and existing small animals.
 
 Size: L
 
@@ -39,3 +39,15 @@ Acceptance Criteria:
 3. Users can share the settlement screen with friends
 
    Size: S
+
+Yutong Wang
+
+Ye Wang
+
+Zijin Wu
+
+Yunfei Shang
+
+Yukun Su
+
+Shaoyi Zong
