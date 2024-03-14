@@ -10,7 +10,16 @@
 
 **_Working agreement_**
 
+1. Everyone must participate group meeting on time, unless he has asked for leave in advance
+2. Every weekend everyone need to update the group's product development record
+3. During the program development process, variable names must be uniformly named in a big hump style
+4. During the program development process, every customized fuction must have a clear comment
+5. Everyone who have finished his task must update the KanBan and the Test Engineer must test the module within one day and give feedback
+6. Important messages within the group (such as those related to task changes or unexpected situations leading to target adjustments) need to be replied to within one hour. Failure to reply will be considered as not seeing, and the Product Manager will notify the member did not reply by phone
+7. Everyone must try his best to finish his task before deadline
+8. The front-end developers must communicate with the back-end developers often
+
+**_Calendar_**
+
 1. Daily meeting at 10:30 pm, discussing the tasks completed by each person each day and their goals for the next day
 2. Weekly meeting every Saturday evening at 9:00 PM, review the tasks completed this week, and develop tasks for next week (overall and individual tasks)
-3. Important messages within the group (such as those related to task changes or unexpected situations leading to target adjustments and @ everyone's messages) need to be replied to within one hour. Failure to reply will be considered as not seeing, and the group leader will notify the member did not reply by phone
-4. During the program development process, variable names are uniformly named in a big hump style, every customized fuction should have a clear comment
