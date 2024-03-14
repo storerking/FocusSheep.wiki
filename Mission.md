@@ -1,4 +1,4 @@
-_**Team Mission**_
+**_Team Mission_**
 
 Our project, Sheep And Time, aims to address the crucial need for improved efficiency and focus among our target users - primarily students (especially university students), working professionals, and job seekers. These groups often struggle with time management and maintaining focus due to distractions and lack of self-control. By combining elements of farm animals with a time management tool, we aim to provide a fun and engaging way for users to enhance their concentration and productivity.
 
@@ -13,26 +13,6 @@ Our project, Sheep And Time, aims to address the crucial need for improved effic
 4.Enhancing user engagement: Provide features like achievement systems, personalized farm decorations, and unique interactions with farm animals to keep users motivated and engaged in improving their focus and time management skills.
 
 5.Integrating social sharing functionalities: Enable users to share their farm and achievements with friends on social media platforms like WeChat, fostering a sense of community and healthy competition among users.
-
-**Our group will do:**
-
-1. Self study WeChat mini program development, JavaScript, cloud development (2-3 weeks)
-
-2. Conduct the second round of user research (1 week, expected: 150 copies)
-
-3. Members jointly design the main framework of the UI interface(smooth page, vivid and cute art style) (1-2 weeks)
-
-4. Front end developers develop the UI main framework and keep in touch with the backend at all times (3 weeks)
-
-5. Backend development team builds cloud platform framework and builds user database (3 weeks)
-
-6. Submit program related information, publish the program and wait for review (7-15 working days)
-
-7. Testers conduct testing and experience user feedback (1-2 weeks)
-
-8. All members will fine tune the program based on user feedback (1-2 weeks)
-
-Simultaneous execution of 1, 2, and 3, and simultaneous execution of 3 and 4
 
 Group Member:
 
