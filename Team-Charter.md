@@ -1,1 +1,1 @@
-**_Definination of Done_**
+**_Definition of Done_**
