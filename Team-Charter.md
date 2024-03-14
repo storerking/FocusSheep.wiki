@@ -4,8 +4,8 @@
 * [ ] Variables and fuctions named understandable
 * [ ] Acceptance criteria fullfiled
 * [ ] Unit tests written and passing
-* [ ] Integration tests written and passing
-* [ ] Documents updated timely
+* [ ] Integration tests (integrating both frontend and backend) written and passing 
+* [ ] Documents (wiki, team development records) updated timely
 * [ ] Feedback from test-users
 
 **_Working agreement_**
