@@ -33,3 +33,17 @@
  9. Testers conduct testing and experience user feedback (1-2 weeks)
 10. All members will fine tune the program based on user feedback (1-2 weeks)
 11. Group presentation (14th week)
+
+Group Member:
+
+Yutong Wang
+
+Ye Wang
+
+Yunfei Shang
+
+Zijin Wu
+
+Yukun Su
+
+Shaoyi Zong
