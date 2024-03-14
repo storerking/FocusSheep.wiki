@@ -1,7 +1,7 @@
 **_Definition of Done_**
 
-* [ ] Code comments written clearly
 * [ ] Variables and fuctions named understandable
+* [ ] Code comments written clearly
 * [ ] Acceptance criteria fullfiled
 * [ ] Unit tests written and passing
 * [ ] Integration tests (integrating both frontend and backend) written and passing
