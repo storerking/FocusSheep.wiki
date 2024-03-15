@@ -6,7 +6,7 @@
 * [ ] Unit tests written and passing
 * [ ] Integration tests (integrating both frontend and backend) written and passing
 * [ ] Documents (wiki, team development records, fixed bug records) updated timely
-* [ ] Feedback from test-users
+* [ ] Feedback from test engineer
 
 **_Working agreement_**
 
