@@ -6,9 +6,9 @@ Acceptance Criteria:
 
 \-I need a concise and clear introduction to the product features.
 
-\-I need a personal data page where I can view my data at any time. 
+\-I need a personal data page where I can view my data at any time.
 
-Size: S   MUST
+Size: S    MUST
 
 **_Login Page_**
 
@@ -18,7 +18,7 @@ Acceptance Criteria:
 
 \-I can register a new user account.
 
-\-Once I have an account, I can log in. 
+\-Once I have an account, I can log in.
 
 Size: S    MUST
 
@@ -28,13 +28,13 @@ As a user, I want to be able to set my own focus time for concentration and have
 
 Acceptance Criteria:
 
-\-There should be a focus page. 
+\-There should be a focus page.
 
-\-I can set the duration of the focus mode. 
+\-I can set the duration of the focus mode.
 
-\-I can see the timer (count up/countdown/progress bar) during the focus time. 
+\-I can see the timer (count up/countdown/progress bar) during the focus time.
 
-Size: S   MUST
+Size: S    MUST
 
 **_Focus Mode Data and Sharing_**
 
@@ -42,9 +42,9 @@ As a user, I want to obtain data about my focus session after it ends and have t
 
 Acceptance Criteria:
 
-\-I can see the duration of my focus session and the rewards earned. 
+\-I can see the duration of my focus session and the rewards earned.
 
-\-I can generate a poster to easily share the data. 
+\-I can generate a poster to easily share the data.
 
 Size: M    COULD
 
@@ -54,13 +54,13 @@ As a user, I want to use the rewards earned from focus sessions to purchase virt
 
 Acceptance Criteria:
 
-\-I can quickly find desired items based on categories in the store page. 
+\-I can quickly find desired items based on categories in the store page.
 
-\-When viewing an item of interest, I can access its detailed information and price. 
+\-When viewing an item of interest, I can access its detailed information and price.
 
-\-I can use focus session rewards to purchase virtual items. 
+\-I can use focus session rewards to purchase virtual items.
 
-\-The store page should display available virtual items and their prices. 
+\-The store page should display available virtual items and their prices.
 
 Size: M    MUST
 
@@ -74,7 +74,7 @@ Acceptance Criteria:
 
 \-I can accquire new animals through the focus mode or the store.
 
-\-I can interact with my animals. 
+\-I can interact with my animals.
 
 \-My farm data needs to be updated and saved in a time
 
@@ -86,13 +86,13 @@ As a user, I want my farm to provide me with enough freshness.
 
 Acceptance Criteria:
 
-\-I want multiple types of animals on my farm, each with different subspecies. 
+\-I want multiple types of animals on my farm, each with different subspecies.
 
-\-I want rare hidden animals to be present on my farm. 
+\-I want rare hidden animals to be present on my farm.
 
-\-Different animals should have unique interactions with me. 
+\-Different animals should have unique interactions with me.
 
-\-Animal interactions should be lively and diverse. 
+\-Animal interactions should be lively and diverse.
 
 Size: L    SHOULD
 
@@ -102,7 +102,7 @@ As a user, I want to be able to view my friends' farms and have them see mine.
 
 Acceptance Criteria:
 
-\-I want to be able to visit my friends' farms. 
+\-I want to be able to visit my friends' farms.
 
 \-I can share my farm with friends or on WeChat Moments.
 
@@ -123,3 +123,17 @@ Acceptance Criteria:
 \-Achievements should include both easily unlockable and challenging ones.
 
 Size: M    MUST
+
+Group Member:
+
+Yutong Wang
+
+Ye Wang
+
+Yunfei Shang
+
+Zijin Wu
+
+Yukun Su
+
+Shaoyi Zong
