@@ -8,7 +8,7 @@ Acceptance Criteria:
 
 \-I need a personal data page where I can view my data at any time.
 
-Size: S    MUST
+**Size: S MUST**
 
 **_Login Page_**
 
@@ -20,7 +20,7 @@ Acceptance Criteria:
 
 \-Once I have an account, I can log in.
 
-Size: S    MUST
+**Size: S MUST**
 
 **_Focus Mode_**
 
@@ -34,7 +34,17 @@ Acceptance Criteria:
 
 \-I can see the timer (count up/countdown/progress bar) during the focus time.
 
-Size: S    MUST
+**Size: S MUST**
+
+**_Reward and Punishment of Focus Mode_**
+
+As a user cultivating focus, I need both rewards for successful focus and punishments for failed focus.
+
+Acceptance Criteria:
+
+\-I consider staying in the app without exiting or using it in the background until the end of the focus mode as a successful focus; otherwise, it is considered a failed focus. 
+
+\-When I successfully focus, I expect the chosen animal to smoothly arrive at the farm; otherwise, the animal will not reach the farm. **Size: S MUST**
 
 **_Focus Mode Data and Sharing_**
 
@@ -46,7 +56,7 @@ Acceptance Criteria:
 
 \-I can generate a poster to easily share the data.
 
-Size: M    COULD
+**Size: M COULD**
 
 **_Store System_**
 
@@ -62,7 +72,7 @@ Acceptance Criteria:
 
 \-The store page should display available virtual items and their prices.
 
-Size: M    MUST
+**Size: M MUST**
 
 **_Farm Page_**
 
@@ -78,7 +88,7 @@ Acceptance Criteria:
 
 \-My farm data needs to be updated and saved in a time
 
-Size: M    MUST
+**Size: M MUST**
 
 **_Freshness of the Farm_**
 
@@ -94,7 +104,7 @@ Acceptance Criteria:
 
 \-Animal interactions should be lively and diverse.
 
-Size: L    SHOULD
+**Size: L SHOULD**
 
 **_Friend's Farm Sharing_**
 
@@ -106,7 +116,7 @@ Acceptance Criteria:
 
 \-I can share my farm with friends or on WeChat Moments.
 
-Size: M    COULD
+**Size: M COULD**
 
 **_Achievement System_**
 
@@ -122,7 +132,7 @@ Acceptance Criteria:
 
 \-Achievements should include both easily unlockable and challenging ones.
 
-Size: M    MUST
+**Size: M MUST**
 
 Group Member:
 
