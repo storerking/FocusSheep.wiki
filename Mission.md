@@ -12,8 +12,6 @@ Our project, Sheep And Time, aims to address the crucial need for improved effic
 
 4.Enhancing user engagement: Provide features like achievement systems, personalized farm decorations, and unique interactions with farm animals to keep users motivated and engaged in improving their focus and time management skills.
 
-5.Integrating social sharing functionalities: Enable users to share their farm and achievements with friends on social media platforms like WeChat, fostering a sense of community and healthy competition among users.
-
 Group Member:
 
 Yutong Wang
