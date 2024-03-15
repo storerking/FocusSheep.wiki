@@ -22,17 +22,9 @@
 
 **_Calendar_**
 
- 1. Daily meeting at 10:30 pm, discussing the tasks completed by each person each day and their goals for the next day
- 2. Weekly meeting every Saturday evening at 9:00 PM, review the tasks completed this week, and develop tasks for next week (overall and individual tasks)
- 3. Self study WeChat miniprogram development, JavaScript, cloud development (DDL:March 24th)
- 4. Conduct the second round of user research (DDL:March 17th)
- 5. Front end developers develop the UI main framework and keep in touch with the backend at all times (2 weeks)
- 6. Backend development team builds cloud platform framework and builds user database (3 weeks)
- 7. Final integration test (1 week)
- 8. Submit program related information, publish the program and wait for review (7-15 working days)
- 9. Testers conduct testing and experience user feedback (1-2 weeks)
-10. All members will fine tune the program based on user feedback (1-2 weeks)
-11. Group presentation (14th week)
+1. Daily meeting at 10:30 pm, discussing the tasks completed by each person each day and their goals for the next day
+2. Weekly meeting every Saturday evening at 9:00 PM, review the tasks completed this week, and develop tasks for next week (overall and individual tasks)
+3. Every day evert group member should spear at least one hour to study knowledge about the development of wechat miniprogram
 
 Group Member:
 
