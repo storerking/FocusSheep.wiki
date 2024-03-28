@@ -4,7 +4,7 @@ As a first-time user of this product, I want to quickly understand the product f
 
 Acceptance Criteria:
 
-\-I need a concise and clear introduction to the product features.
+\-I need a swiper-style introduction to the product features.
 
 \-I need a personal data page where I can view my data at any time.
 
@@ -42,9 +42,11 @@ As a user cultivating focus, I need both rewards for successful focus and punish
 
 Acceptance Criteria:
 
-\-I consider staying in the app without exiting or using it in the background until the end of the focus mode as a successful focus; otherwise, it is considered a failed focus. 
+\-I consider staying in the app without exiting or using it in the background until the end of the focus mode as a successful focus; otherwise, it is considered a failed focus.
 
-\-When I successfully focus, I expect the chosen animal to smoothly arrive at the farm; otherwise, the animal will not reach the farm. **Size: S MUST**
+\-When I successfully focus, I expect the chosen animal to arrive at the farm; otherwise, the animal will not reach the farm. 
+
+**Size: S MUST**
 
 **_Focus Mode Data and Sharing_**
 
