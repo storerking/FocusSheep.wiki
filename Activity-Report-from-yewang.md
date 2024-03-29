@@ -1,3 +1,5 @@
 March 25-March 31
 
-1.issue
+issue： no issues to report.
+
+1. The "Achievement" and "Store" Page
