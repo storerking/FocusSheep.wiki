@@ -12,6 +12,8 @@ Issue: No issues to report!
 
 Focus Mode - The "Focus" Page--1 - Done
 
+Focus Mode&Farm Page&Store System&Achievement System&Login Page - Basic Frame -Done
+
 1\. I designed and created the basic outline of the whole project
 
 30 min
