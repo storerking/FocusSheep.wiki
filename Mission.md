@@ -18,10 +18,11 @@ Yutong Wang
 
 Ye Wang
 
+Shaoyi Zong
+
 Yunfei Shang
 
 Zijin Wu
 
 Yukun Su
 
-Shaoyi Zong
