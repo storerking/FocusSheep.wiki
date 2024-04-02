@@ -4,7 +4,27 @@ Issue: No issues to report!
 
 Focus Mode - The "Focus" Page--2 - In Progress
 
-1. 
+1.I added a pop-up to the page which will only appear when the count-down is finished. The pop-up tell about the count-down period and ask the user whether to continue focusing, which will gain more coins as reward
+
+20min
+
+2.I  added a new page to creat the count-up timer. When the count-down finishes and the user select the "continue focus" button on the pop-up, the new page called "Count-up" will be displayed, the page have a count-up timer with the accuracy in second and a button called "finish focusing". When the "finish focusing" button is clicked, the count-up will finish, and a new pop-up will appear, telling user the count-up period
+
+50min
+
+3.I designed the basic outlook of the "Count-up" page
+
+20min
+
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/20
+
+4.I moved the ISSUE "User guidance" to Done on April 2, 2024 @ 9:02 pm
+
+5.I moved the ISSUE "The FARM Page--2" to Review on April 2, 2024 @ 9:04 pm
+
+6.I moved the ISSUE "The FOCUS Page--2" to Review on April 2, 2024 @ 9:05 pm
+
+Signed by:
 
 **_March 17 - March 25_**
 
@@ -14,7 +34,7 @@ Focus Mode - The "Focus" Page--1 - Done
 
 Focus Mode&Farm Page&Store System&Achievement System&Login Page - Basic Frame -Done
 
-1\. I designed and created the basic outline of the whole project
+1\. I designed and created the basic outline of the whole project，I created 3 main pages with 3 tabbar through which the user can jump to other main pages
 
 30 min
 
