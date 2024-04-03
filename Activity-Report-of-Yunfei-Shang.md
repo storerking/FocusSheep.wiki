@@ -8,4 +8,4 @@ Issue:
 
 March 25 - March 31
 
-1.Prelimiinarily design the login page 240 minutes.
+1.Prelimiinarily design the login page which take me about 240 minutes.
