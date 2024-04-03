@@ -8,7 +8,7 @@ Focus Mode - The "Focus" Page--2 - In Progress
 
 20min
 
-2.I  added a new page to creat the count-up timer. When the count-down finishes and the user select the "continue focus" button on the pop-up, the new page called "Count-up" will be displayed, the page have a count-up timer with the accuracy in second and a button called "finish focusing". When the "finish focusing" button is clicked, the count-up will finish, and a new pop-up will appear, telling user the count-up period
+2.I added a new page to creat the count-up timer. When the count-down finishes and the user select the "continue focus" button on the pop-up, the new page called "Count-up" will be displayed, the page have a count-up timer with the accuracy in second and a button called "finish focusing". When the "finish focusing" button is clicked, the count-up will finish, and a new pop-up will appear, telling user the count-up period
 
 50min
 
@@ -54,8 +54,4 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 5.I moved the issue "Focus Page--1" to done on March 23, 2024 @ 6:05pm
 
-Signed by:wangye
-
-Signed by:Shaoyi Zong
-
-Signed by：YuKun Su
+Signed by: wangye, Shaoyi Zong, YuKun Su
