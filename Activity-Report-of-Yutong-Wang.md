@@ -24,6 +24,8 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 6.I moved the ISSUE "The FOCUS Page--2" to Review on April 2, 2024 @ 9:05 pm
 
+7.I moved the ISSUE "The Achievement and Store Page" to Done on April 5, 2024 @ 4:48 pm
+
 Signed by:Zijin Wu,
 
 **_March 17 - March 25_**
