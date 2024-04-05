@@ -18,13 +18,23 @@ Focus Mode - The "Focus" Page--2 - In Progress
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/20
 
-4.I moved the ISSUE "User guidance" to Done on April 2, 2024 @ 9:02 pm
+Login - The Basic Frame of Login - Done
 
-5.I moved the ISSUE "The FARM Page--2" to Review on April 2, 2024 @ 9:04 pm
+4.I created the basic frame of the log in page. When the user guidance finishes, this page will show up
 
-6.I moved the ISSUE "The FOCUS Page--2" to Review on April 2, 2024 @ 9:05 pm
+25min
 
-7.I moved the ISSUE "The Achievement and Store Page" to Done on April 5, 2024 @ 4:48 pm
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/35
+
+5.I moved the ISSUE "User guidance" to Done on April 2, 2024 @ 9:02 pm
+
+6.I moved the ISSUE "The FARM Page--2" to Review on April 2, 2024 @ 9:04 pm
+
+7.I moved the ISSUE "The FOCUS Page--2" to Review on April 2, 2024 @ 9:05 pm
+
+8.I moved the ISSUE "The Achievement and Store Page" to Done on April 5, 2024 @ 4:48 pm
+
+9.I moved the ISSUE "The Basic Frame of Login" to Done on April 5, 2024 @ 5:44 pm
 
 Signed by:Zijin Wu,
 
