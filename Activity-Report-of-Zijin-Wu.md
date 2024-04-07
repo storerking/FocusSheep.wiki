@@ -10,16 +10,17 @@ time : 30mins
 
 time : 30mins
 
+
+
 **1.Apr~7.Apr**
 
 Issue:No issues to report!
 
 1.I built up the basic frame of _'achievement'_ page
 
-
 time : 30mins
 
-2.I added different achievement icons into the 'achievement' page
+2.I added different achievement icons into the _'achievement'_ page
 
 time : 25mins
 
