@@ -1,5 +1,28 @@
-25.Mar-31.Mar
+**25.Mar-31.Mar**
 
 Issue:No issues to report!
 
-1.I build up the basic frame of page 'farm',added a picture as the background and add an icon 'stroe'.
+1.I built up the basic frame of page _'farm'_,added a picture as the background and add an icon _'stroe'_.
+
+time : 30mins
+
+2.I build up the _'store'_ page,use the _'swiper'_ tap to make a block that I can scroll screen to look animals I can buy,and write the introduction for them.
+
+time : 30mins
+
+**1.Apr~7.Apr**
+
+Issue:No issues to report!
+
+1.I built up the basic frame of _'achievement'_ page
+
+
+time : 30mins
+
+2.I added different achievement icons into the 'achievement' page
+
+time : 25mins
+
+3.I write introductions for these achievements.
+
+time : 10mins
