@@ -12,4 +12,4 @@ Signed by: Yutong Wang,
 
 I studied the basic knowledge about Wechat small program development of front-end which to be used for the docking of the front-end and back-end of Wechat small program in the future. Time:340 min
 
-Signed by: Yutong Wang, Ye Wang
+Signed by: Yutong Wang, Ye Wang,Zijin Wu,
