@@ -2,7 +2,9 @@
 
 No issues to report!
 
-1.Prelimiinarily design the login page which take me about 240 minutes.
+1.Prelimiinarily design the login page.This page has two ways to load on to distinguish the old and new users.And this page for the new users could get their nickname and profile picture. This work take me about 240 minutes.
+
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/11
 
 Signed by: Yutong Wang,
 
@@ -10,8 +12,12 @@ Signed by: Yutong Wang,
 
 Issue:No issues to report!
 
-1.Finish the me page-1 and the me page-2. It costs me about 180 minutes.
+1.Finish the me page-1. This page can show the information including nickname, profile picture, total focus time and the number of gold. It costs me about 180 minutes.
 
-2.Watch the videos and learn how to design front end engineering.
+link:
+
+2.Finish the me page-2.This page has three pictures to jump to the history, illustrated handbook and achievement pages respectively.  It costs me about 180 minutes.
+
+link:
 
 Signed by: Yutong Wang,
