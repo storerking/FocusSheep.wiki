@@ -1,18 +1,4 @@
-**25.Mar-31.Mar**
-
-Issue:No issues to report!
-
-1.I built up the basic frame of page _'farm'_,added a picture as the background and add an icon _'stroe'_.
-
-time : 30mins
-
-2.I build up the _'store'_ page,use the _'swiper'_ tap to make a block that I can scroll screen to look animals I can buy,and write the introduction for them.
-
-time : 30mins
-
-Signed by:
-
-**1.Apr~7.Apr**
+**1.Apr\~7.Apr**
 
 Issue:No issues to report!
 
@@ -28,4 +14,18 @@ time : 25mins
 
 time : 10mins
 
-Signed by:
+Signed by: Yutong Wang
+
+**25.Mar-31.Mar**
+
+Issue:No issues to report!
+
+1.I built up the basic frame of page _'farm'_,added a picture as the background and add an icon _'stroe'_.
+
+time : 30mins
+
+2.I build up the _'store'_ page,use the _'swiper'_ tap to make a block that I can scroll screen to look animals I can buy,and write the introduction for them.
+
+time : 30mins
+
+Signed by: Yutong Wang
