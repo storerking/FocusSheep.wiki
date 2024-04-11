@@ -44,9 +44,9 @@ Acceptance Criteria:
 
 \-I consider staying in the app without exiting or using it in the background until the end of the focus mode as a successful focus; otherwise, it is considered a failed focus.
 
-\-When I successfully focus, I expect the chosen animal to arrive at the farm; otherwise, the animal will not reach the farm. 
+\-When I successfully focus, I expect the chosen animal to arrive at the farm; otherwise, the animal will not reach the farm.
 
-**Size: S MUST**
+**Size: M MUST**
 
 **_Focus Mode Data and Sharing_**
 
