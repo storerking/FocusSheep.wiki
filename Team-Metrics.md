@@ -25,8 +25,8 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 | Metrics | Group Feeling |
 |---------|---------------|
-| Team work |  |
-| Communication |  |
-| Collaboration |  |
-| Initiative |  |
+| Team work | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/1.png?sign=1797552ee3c0fbe14c96f8ed07ef6391&t=1712754535 |
+| Communication | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/1.png?sign=1797552ee3c0fbe14c96f8ed07ef6391&t=1712754535 |
+| Collaboration | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/1.png?sign=1797552ee3c0fbe14c96f8ed07ef6391&t=1712754535 |
+| Initiative | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/1.png?sign=1797552ee3c0fbe14c96f8ed07ef6391&t=1712754535 |
 
