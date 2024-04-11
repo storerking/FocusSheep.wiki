@@ -4,7 +4,7 @@
 
 I studied the knowledge about Wechat small program development of back-end for development of the database in the future. Time: 550 min
 
-Signed by: Yutong Wang,
+Signed by: Yutong Wang,Yukun Su
 
 **March 17 - March 25**
 
