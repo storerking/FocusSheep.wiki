@@ -1,3 +1,9 @@
+**March 19-March 25**
+
+issue：no issues to report
+
+I completed my studies on WeChat Mini Program development
+
 **March 25-March 31**
 
 issue：no issues to report
