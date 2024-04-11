@@ -34,6 +34,8 @@ Acceptance Criteria:
 
 \-I can see the timer (count up/countdown/progress bar) during the focus time.
 
+\-When the count-down finish, I want to continue focus by setting a count-up.
+
 **Size: S MUST**
 
 **_Reward and Punishment of Focus Mode_**
