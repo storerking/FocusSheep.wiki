@@ -2,6 +2,34 @@
 
 Issue: No issues to report!
 
+Login - Login Page(SSO) - Done
+
+1.I helped to designed and developed the login page. I solved the problem about the failure in adding new user to the database during the integration test, together with Shaoyi Zong
+
+30min
+
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/11
+
+Focus Mode&Farm Page&Store System&Achievement System&Login Page - Integration test-1 - Review
+
+2.I have finished the overall integration test which connect both the front-end and back-end and the project run smoothly. All the expected fuctions have been achieved.
+
+30min
+
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/37
+
+3.I reviewed and moved the ISSUE "The ME Page--2" to Done on April 2, 2024@7:02pm.
+
+4.I reviewed and moved the ISSUE "Learn Backend Knowledge" to Done on April 7, 2024@7:20pm.
+
+5.I reviewed and moved the ISSUE "The Login Page(SSO)" to Done on April 10, 2024@9:37pm.
+
+6.I reviewed and moved the ISSUE "Database of user" to Done on April 10, 2024@8:42pm.
+
+7.I moved the ISSUE "The ME Page--3" to Done on April 10, 2024@10:34pm
+
+Signed by:
+
 **_March 25 - March 31_**
 
 Issue: No issues to report!
@@ -40,7 +68,7 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 9.I moved the ISSUE "The Basic Frame of Login" to Done on April 5, 2024 @ 5:44 pm
 
-Signed by:Zijin Wu,Ye Wang,Shaoyi Zong，Yukun Su
+Signed by:Zijin Wu,Ye Wang,Shaoyi Zong，Yukun Su, Yunfei Shang
 
 **_March 17 - March 25_**
 
@@ -66,8 +94,12 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 20 min
 
-4.I moved the issue "Basic frame" to done on March 23, 2024 @ 6:00pm
+4.I moved the issue "Basic frame" to Done on March 23, 2024 @ 6:00pm
 
-5.I moved the issue "Focus Page--1" to done on March 23, 2024 @ 6:05pm
+5.I moved the issue "Focus Page--1" to Done on March 23, 2024 @ 6:05pm
+
+6.I moved the ISSUE "Icons" to Done on March 25, 2024 @ 6:44 pm
+
+7.I moved the ISSUE "The FARM Page--1" to Done on March 24, 2024 @ 9:37 pm
 
 Signed by: Ye Wang, Shaoyi Zong, YuKun Su, Zijin Wu, Yunfei Shang
