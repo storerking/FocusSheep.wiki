@@ -6,7 +6,7 @@ No issues to report!
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/11
 
-Signed by: Yutong Wang,Zijin Wu,
+Signed by: Yutong Wang,Zijin Wu,Shaoyi Zong
 
 **March 17 - March 25**
 
@@ -20,4 +20,4 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/11
 
-Signed by: Yutong Wang, Ye Wang,Zijin Wu,
+Signed by: Yutong Wang, Ye Wang,Zijin Wu,Shaoyi Zong
