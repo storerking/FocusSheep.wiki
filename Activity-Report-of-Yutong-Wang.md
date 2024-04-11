@@ -36,7 +36,7 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 9.I moved the ISSUE "The Basic Frame of Login" to Done on April 5, 2024 @ 5:44 pm
 
-Signed by:Zijin Wu,Ye Wang,Shaoyi Zong
+Signed by:Zijin Wu,Ye Wang,Shaoyi Zong，Yukun Su
 
 **_March 17 - March 25_**
 
