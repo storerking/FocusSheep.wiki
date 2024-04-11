@@ -1,3 +1,6 @@
+After our group discussion, the score of our user stories is as follows：1 2 2 3 3 3 5 8 3 5
+
+link：
 
 **_March 25 - March 31_**
 
