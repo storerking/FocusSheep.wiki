@@ -14,8 +14,7 @@ time : 25mins
 
 time : 10mins
 
-Signed by: Yutong Wang 
-Shaoyi Zong
+Signed by: Yutong Wang Shaoyi Zong
 
 **25.Mar-31.Mar**
 
@@ -29,5 +28,4 @@ time : 30mins
 
 time : 30mins
 
-Signed by: Yutong Wang
-Shaoyi Zong
+Signed by: Yutong Wang Shaoyi Zong，Yukun Su
