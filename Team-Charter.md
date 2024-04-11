@@ -5,7 +5,7 @@
 * [ ] Acceptance criteria fullfiled
 * [ ] Unit tests written and passing
 * [ ] Integration tests (integrating both frontend and backend) written and passing
-* [ ] Documents (wiki, team development records, fixed bug records) updated timely
+* [ ] Documents (codes, activity report, team metrics, sprint review, issues) updated timely
 * [ ] Feedback from test engineer
 
 **_Working agreement_**
@@ -39,4 +39,3 @@ Zijin Wu
 Shaoyi Zong
 
 Yukun Su
-
