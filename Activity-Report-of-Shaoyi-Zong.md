@@ -1,8 +1,22 @@
+**April 10 - April 17**
+
+1.Issue:Getting the user login screen cannot get the user avatar when integrated into the application body
+
+I completed the selection of avatar and nickname for the first login user of wechat mini program, and recorded the user data and the initial number of gold coins into the database.
+
+Time:130min 
+
+2.Wang Yutong and I completed the docking work between the user login information access interface and the overall mini program.The problem that the avatar could not be obtained from the integration of the user information page was caused by the inconsistency of the version, which has been solved.
+
+Time:50min 
+
+Signed by:Yutong Wang
+
 **March 25 - March 31**
 
 1.Issue: No issues to report!
 
-I studied the knowledge about Wechat small program development of back-end for development of the database in the future. 
+I studied the knowledge about Wechat small program development of back-end for development of the database in the future.
 
 Time: 550 min
 
@@ -12,23 +26,8 @@ Signed by: Yutong Wang, Ye Wang
 
 1.Issue:No issues to report!
 
-I studied the basic knowledge about Wechat small program development of front-end which to be used for the docking of the front-end and back-end of Wechat small program in the future. 
+I studied the basic knowledge about Wechat small program development of front-end which to be used for the docking of the front-end and back-end of Wechat small program in the future.
 
 Time:340 min
 
 Signed by: Yutong Wang, Ye Wang, Zijin Wu,Yukun Su
-
-**Aprilh 10 - April 17**
-
-1.Issue:Getting the user login screen cannot get the user avatar when integrated into the application body
-
-I completed the selection of avatar and nickname for the first login user of wechat mini program, and recorded the user data and the initial number of gold coins into the database.
-
-Time:130min
-2.Issue:No issues to report!
-Wang Yutong and I completed the docking work between the user login information access interface and the overall mini program.The problem that the avatar could not be obtained from the integration of the user information page was caused by the inconsistency of the version, which has been solved.
-
-Time:50min
-Signed by:
-
-
