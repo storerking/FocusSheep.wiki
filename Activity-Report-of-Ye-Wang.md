@@ -28,6 +28,8 @@ Store System: The "Achievement" and "Store" Page --In Progress
 
 1.I made a ppt, which included various ICONS of the store page and achievements page (including content description).
 
+45m
+
 link：https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/21
 
 Signed by: Yutong Wang,Shaoyi Zong，Yukun Su
@@ -40,8 +42,12 @@ Me system: The animals page
 
 1.I made a animals page to show all the animals that users gained.
 
+40m
+
 2.User can click the icon of animals and see the introduction of this animals.
+
+40m
 
 link: [The "Animal" Page (#33) · 议题 · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · GitLab (drexel.edu)](https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/33)
 
-Signed by: 
+Signed by:
