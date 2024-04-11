@@ -4,9 +4,9 @@ Issue: No issues to report!
 
 Login - Login Page(SSO) - Done
 
-1.I helped to designed and developed the login page. I solved the problem about the failure in adding new user to the database during the integration test, together with Shaoyi Zong
+1.I helped to designed and developed the login page. During the integration test, I, together with Shaoyi Zong, solved the problem about the inabilty to select an avatar when logging in caused by the failure in adding new user to the database , which turned out to be the version problem.
 
-30min
+50min
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/11
 
