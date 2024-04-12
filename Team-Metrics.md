@@ -6,7 +6,7 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_March 25 - March 31_**
 
-**_velocity:The "Achievement" and "Store" Page " 2' ",_**
+**_velocity:The "Achievement" and "Store" Page " 2' ",The guidance " 1' ",The farm page" 2'" , The login page "1'"_**
 
 **_burndown chart_**
 
