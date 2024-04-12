@@ -21,7 +21,9 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_March 25 - March 31_**
 
-**_velocity:The "Achievement" and "Store" Page " 2' ",The guidance " 1' ",The farm page" 2'" , The login page "1'"_**
+**_velocity:~~The "Achievement" and "Store" Page " 2' ",The guidance " 1' ",The farm page" 2'" , The login page "1'"~~_**
+
+https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/E2.png?sign=43b6cdf101bbadf0f5d5361dfa6708e3&t=1712885400
 
 **_burndown chart: Our picture shows insertion failure so we add the URL_**
 
@@ -36,7 +38,9 @@ https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/2.png?sign=419909c
 
 **_March 17 - March 25_**
 
-**_velocity: The focus mode" 2' " The me page" 1' " The icons" 1' "_**
+**_velocity: ~~The focus mode" 2' " The me page" 1' " The icons" 1' "~~_**
+
+https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/E1.png?sign=a53b064066477ae20bd722694d2d7992&t=1712885447
 
 **_burndown chart: Our picture shows insertion failure so we add the URL_**
 
