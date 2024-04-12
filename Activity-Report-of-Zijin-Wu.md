@@ -1,4 +1,4 @@
-**1.Apr~14.Apr**
+**1.Apr\~14.Apr**
 
 Issue:No issues to report!
 
@@ -14,7 +14,7 @@ time : 25mins
 
 time : 10mins
 
-Signed by: Yutong Wang, Shaoyi Zong, Ye Wang
+Signed by: Yutong Wang, Shaoyi Zong, Ye Wang, Yunfei Shang
 
 **25.Mar-31.Mar**
 
@@ -28,12 +28,12 @@ time : 30mins
 
 time : 30mins
 
-Signed by: Yutong Wang, Shaoyi Zong，Yukun Su, Ye Wang
+Signed by: Yutong Wang, Shaoyi Zong，Yukun Su, Ye Wang, Yunfei Shang
 
-**17.Mar~24.Mar**
+**17.Mar\~24.Mar**
 
 Issue:No issue to report!
 
 I watched teaching videos on WeChat mini program development and learned how to develop mini programs.
 
-Signed by:Shaoyi Zong
+Signed by:
