@@ -6,8 +6,6 @@ Acceptance Criteria:
 
 \-I need a swiper-style introduction to the product features.
 
-\-I need a personal data page where I can view my data at any time.
-
 **Size: S MUST**
 
 **_Login Page_**
@@ -21,6 +19,20 @@ Acceptance Criteria:
 \-Once I have an account, I can log in.
 
 **Size: S MUST**
+
+**_Me Page_**
+
+As a user, I want to view my personal information at any time.
+
+Acceptance Criteria:
+
+\-I can see my data after logging in.
+
+\-The page should be connected to other pages.
+
+\-When my data updates, the page should show the new data.\\
+
+**_Size: S MUST_**
 
 **_Focus Mode_**
 
