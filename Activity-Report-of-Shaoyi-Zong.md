@@ -10,7 +10,7 @@ Time:130min
 
 Time:50min
 
-Signed by:Yutong Wang, Yunfei Shang
+Signed by:Yutong Wang, Yunfei Shang,Zijin Wu
 
 **March 25 - March 31**
 
@@ -20,7 +20,7 @@ I studied the knowledge about Wechat small program development of back-end for d
 
 Time: 550 min
 
-Signed by: Yutong Wang, Ye Wang, Yunfei Shang
+Signed by: Yutong Wang, Ye Wang, Yunfei Shang,Zijin Wu
 
 **March 17 - March 25**
 
