@@ -1,8 +1,8 @@
-After our group discussion, the score of our user stories is as follows：1 2 2 3 3 3 5 8 3 5（**Follow the sequence**）
+**_After our group discussion, the score of our user stories is as follows：1 2 2 3 3 3 3 5 8 3 5_**（**Follow the sequence**）
 
 link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · GitLab (drexel.edu)](https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/wikis/User-Stories)
 
-**Remind**： Because not all of our user stories are completed every time, we will scale down the score according to the degree of completion.
+**Remind**： Because not all of our user stories are completed every time, we will scale down the score according to the degree of completion (eg. We finished half of a user story so we will ).
 
 **_PS: We have trouble in adding images, so we use the URL instead_**
 
@@ -20,7 +20,9 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_velocity:The "Achievement" and "Store" Page " 2' ",The guidance " 1' ",The farm page" 2'" , The login page "1'"_**
 
-**_burndown chart: Our picture shows insertion failure_**
+**_burndown chart: Our picture shows insertion failure so we add the URL_**
+
+https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/2.png?sign=419909c905c17cc85d6119723b346a26&t=1712884355
 
 | Metrics | Group Feeling |
 |---------|---------------|
@@ -33,7 +35,9 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_velocity: The focus mode" 2' " The me page" 1' " The icons" 1' "_**
 
-**_burndown chart: Our picture shows insertion failure_**
+**_burndown chart: Our picture shows insertion failure so we add the URL_**
+
+https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/111.png?sign=0c14fa1a2c47576879827696a9066aa8&t=1712884314
 
 | Metrics | Group Feeling |
 |---------|---------------|
