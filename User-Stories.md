@@ -160,7 +160,7 @@ Acceptance Criteria:
 
 \-I can see the introduction of every animal
 
-**Size: M MUST**
+**Size: S MUST**
 
 Group Member:
 
