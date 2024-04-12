@@ -4,18 +4,30 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **Remind**： Because not all of our user stories are completed every time, we will scale down the score according to the degree of completion.
 
+**_PS: We have trouble in adding images, so we use the URL instead_**
+
+**_April 1 - April 14_**
+
+**_velocity:_** 
+
+|  |  |
+|--|--|
+|  |  |
+|  |  |
+|  |  |
+
 **_March 25 - March 31_**
 
-**_velocity: The "Achievement" and "Store" Page " 2' ",The guidance " 1' ",The farm page" 2'" , The login page "2'"_**
+**_velocity:The "Achievement" and "Store" Page " 2' ",The guidance " 1' ",The farm page" 2'" , The login page "1'"_**
 
 **_burndown chart_**
 
 | Metrics | Group Feeling |
 |---------|---------------|
-| Team work |  |
-| Communication |  |
-| Collaboration |  |
-| Initiative |  |
+| Team work | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/1.png?sign=26a88f264ba2b8bac68ebfe9ee68d29f&t=1712883565 |
+| Communication | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/1.png?sign=26a88f264ba2b8bac68ebfe9ee68d29f&t=1712883565 |
+| Collaboration | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/1.png?sign=26a88f264ba2b8bac68ebfe9ee68d29f&t=1712883565 |
+| Initiative | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/0.png?sign=bbb72335a1172d3a853b056ecfa3941a&t=1712883506 |
 
 **_March 17 - March 25_**
 
