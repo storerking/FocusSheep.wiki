@@ -21,7 +21,7 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_velocity: The focus mode" 2' " The me page" 1' " The icons" 1' "_**
 
-**_burndown chart:_**
+**_burndown chart: Our picture shows insertion failure_**
 
 | Metrics | Group Feeling |
 |---------|---------------|
