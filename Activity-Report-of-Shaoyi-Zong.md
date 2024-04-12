@@ -20,7 +20,7 @@ I studied the knowledge about Wechat small program development of back-end for d
 
 Time: 550 min
 
-Signed by: Yutong Wang, Ye Wang, Yunfei Shang,Zijin Wu
+Signed by: Yutong Wang, Ye Wang, Yunfei Shang,Zijin Wu,Yukun Su
 
 **March 17 - March 25**
 
