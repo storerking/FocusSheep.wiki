@@ -6,7 +6,7 @@ I completed the selection of avatar and nickname for the first login user of wec
 
 Time:130min
 
-2.Wang Yutong and I completed the docking work between the user login information access interface and the overall mini program.The problem that the avatar could not be obtained from the integration of the user information page was caused by the inconsistency of the version, which has been solved.
+2.Yutong Wang and I completed the docking work between the user login information access interface and the overall mini program.The problem that the avatar could not be obtained from the integration of the user information page was caused by the inconsistency of the version, which has been solved.
 
 Time:50min
 
