@@ -24,4 +24,4 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/11
 
-Signed by: Yutong Wang, Ye Wang,Zijin Wu,Shaoyi Zong，Yukun Su，
+Signed by: Yutong Wang, Ye Wang,Zijin Wu,Shaoyi Zong，Yukun Su
