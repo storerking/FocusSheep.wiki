@@ -1,4 +1,4 @@
-**April 10-April 17**
+**April 1-April 14**
 
 issue: no issue to report.
 
@@ -28,7 +28,7 @@ Store System: The "Achievement" and "Store" Page --In Progress
 
 link： https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/21
 
-Signed by: Yutong Wang,Shaoyi Zong，Yukun Su,  Yunfei Shang,Zijin Wu
+Signed by: Yutong Wang,Shaoyi Zong，Yukun Su, Yunfei Shang,Zijin Wu
 
 **March 19-March 25**
 
