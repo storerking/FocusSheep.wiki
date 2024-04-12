@@ -36,4 +36,4 @@ issue：no issues to report
 
 I completed my studies on WeChat Mini Program development
 
-signed by：
+signed by：Shaoyi Zong
