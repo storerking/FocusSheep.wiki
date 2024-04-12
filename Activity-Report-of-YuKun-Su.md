@@ -14,7 +14,7 @@ create other basic class
 
 2h45m
 
-signed by:Yunfei Shang,Shaoyi Zong
+signed by:Yunfei Shang,Shaoyi Zong, Ye Wang
 
 **March 25-March 31**
 
@@ -36,4 +36,4 @@ issue：no issues to report
 
 I completed my studies on WeChat Mini Program development
 
-signed by：Shaoyi Zong
+signed by：Shaoyi Zong, Ye Wang
