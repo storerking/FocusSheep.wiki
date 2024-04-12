@@ -8,7 +8,7 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_April 1 - April 14_**
 
-**_velocity:_** 
+**_velocity:_**
 
 |  |  |
 |--|--|
@@ -20,7 +20,7 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_velocity:The "Achievement" and "Store" Page " 2' ",The guidance " 1' ",The farm page" 2'" , The login page "1'"_**
 
-**_burndown chart_**
+**_burndown chart: Our picture shows insertion failure_**
 
 | Metrics | Group Feeling |
 |---------|---------------|
