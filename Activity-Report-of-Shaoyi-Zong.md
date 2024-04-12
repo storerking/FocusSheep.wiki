@@ -4,11 +4,11 @@
 
 I completed the selection of avatar and nickname for the first login user of wechat mini program, and recorded the user data and the initial number of gold coins into the database.
 
-Time:130min 
+Time:130min
 
 2.Wang Yutong and I completed the docking work between the user login information access interface and the overall mini program.The problem that the avatar could not be obtained from the integration of the user information page was caused by the inconsistency of the version, which has been solved.
 
-Time:50min 
+Time:50min
 
 Signed by:Yutong Wang
 
@@ -20,7 +20,7 @@ I studied the knowledge about Wechat small program development of back-end for d
 
 Time: 550 min
 
-Signed by: Yutong Wang, Ye Wang
+Signed by: Yutong Wang, Ye Wang, Yunfei Shang
 
 **March 17 - March 25**
 
@@ -30,4 +30,4 @@ I studied the basic knowledge about Wechat small program development of front-en
 
 Time:340 min
 
-Signed by: Yutong Wang, Ye Wang, Zijin Wu,Yukun Su
+Signed by: Yutong Wang, Ye Wang, Zijin Wu,Yukun Su, Yunfei Shang
