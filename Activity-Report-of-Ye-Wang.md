@@ -14,7 +14,7 @@ Me system: The animals page
 
 link: [The "Animal" Page (#33) · 议题 · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · GitLab (drexel.edu)](https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/33)
 
-Signed by:Yutong Wang, Yunfei Shang
+Signed by:Yutong Wang, Yunfei Shang,Zijin Wu
 
 **March 25-March 31**
 
@@ -28,7 +28,7 @@ Store System: The "Achievement" and "Store" Page --In Progress
 
 link： https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/21
 
-Signed by: Yutong Wang,Shaoyi Zong，Yukun Su,  Yunfei Shang
+Signed by: Yutong Wang,Shaoyi Zong，Yukun Su,  Yunfei Shang,Zijin Wu
 
 **March 19-March 25**
 
