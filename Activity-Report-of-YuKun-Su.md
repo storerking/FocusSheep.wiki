@@ -36,4 +36,4 @@ issue：no issues to report
 
 I completed my studies on WeChat Mini Program development
 
-signed by：Shaoyi Zong, Ye Wang
+signed by：Shaoyi Zong, Ye Wang, Yunfei Shang
