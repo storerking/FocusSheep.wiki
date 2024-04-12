@@ -1,6 +1,10 @@
+April 1 -April 14
+
+No issues to report
+
 **March 25 - March 31**
 
-No issues to report!
+issues:No issues to report!
 
 1.Prelimiinarily design the login page.This page has two ways to load on to distinguish the old and new users.And this page for the new users could get their nickname and profile picture. This work take me about 240 minutes.
 
