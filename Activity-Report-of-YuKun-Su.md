@@ -1,3 +1,21 @@
+**April 1-April 14**
+
+issue：no issues to report
+
+focus system:pop-up bug ,other basic class
+
+Fixed a bug with positive timing
+
+1h 36m
+
+link：[Pop-up Bug (#26) · 议题 · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · GitLab (drexel.edu)](https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/26)
+
+create other basic class
+
+2h45m
+
+signed by
+
 **March 25-March 31**
 
 issue：no issues to report
@@ -18,4 +36,4 @@ issue：no issues to report
 
 I completed my studies on WeChat Mini Program development
 
-Signed by: Yutong Wang,Ye Wang,Zijin Wu,Shaoyi Zong, Yunfei Shang
+signed by：
