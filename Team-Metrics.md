@@ -10,11 +10,14 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_velocity:_**
 
-|  |  |
-|--|--|
-|  |  |
-|  |  |
-|  |  |
+**_burndown chart:_**
+
+| Metrics | Group Feeling |
+|---------|---------------|
+| Team work |  |
+| Initiative |  |
+| Communication |  |
+| Collaboration |  |
 
 **_March 25 - March 31_**
 
