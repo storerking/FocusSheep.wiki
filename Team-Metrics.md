@@ -2,7 +2,7 @@
 
 link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · GitLab (drexel.edu)](https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/wikis/User-Stories)
 
-**Remind**： Because not all of our user stories are completed every time, we will scale down the score according to the degree of completion (eg. We finished half of a user story so we will ).
+**Remind**： Because not all of our user stories are completed every time, we will scale down the score according to the degree of completion (eg. We finished half of a user story so we will \*0.5 to the score of that user story).
 
 **_PS: We have trouble in adding images, so we use the URL instead_**
 
