@@ -144,9 +144,21 @@ Acceptance Criteria:
 
 \-I can view descriptions and unlocking methods for all achievements.
 
-\-Achievements can reward me with coins or animals.
+\-Some achievements can reward me with coins or animals.
 
 \-Achievements should include both easily unlockable and challenging ones.
+
+**Size: M MUST**
+
+**_Animal System_**
+
+As a user who seeks a sense of achievement, I want to unlock various rare animals.
+
+Acceptance Criteria:
+
+\-I can quickly find animals based on different categories.
+
+\-I can see the introduction of every animal
 
 **Size: M MUST**
 
