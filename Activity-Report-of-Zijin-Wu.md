@@ -36,4 +36,4 @@ Issue:No issue to report!
 
 I watched teaching videos on WeChat mini program development and learned how to develop mini programs.
 
-Signed by:
+Signed by:Shaoyi Zong
