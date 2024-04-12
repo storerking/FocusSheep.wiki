@@ -4,7 +4,7 @@ No issues to report
 
 1.Learn Wechat mini program backend cloudservice video.This work take me about 240 minutes.
 
-Signed by:
+Signed by:Zijin Wu
 
 **March 25 - March 31**
 
