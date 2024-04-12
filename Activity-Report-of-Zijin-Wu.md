@@ -14,7 +14,7 @@ time : 25mins
 
 time : 10mins
 
-Signed by: Yutong Wang, Shaoyi Zong, Ye Wang, Yunfei Shang
+Signed by: Yutong Wang, Shaoyi Zong, Ye Wang, Yunfei Shang, Yukun Su
 
 **25.Mar-31.Mar**
 
@@ -36,4 +36,4 @@ Issue:No issue to report!
 
 I watched teaching videos on WeChat mini program development and learned how to develop mini programs.
 
-Signed by:
+Signed by: Yutong Wang, Shaoyi Zong, Ye Wang, Yunfei Shang, Yukun Su
