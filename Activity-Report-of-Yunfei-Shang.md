@@ -2,7 +2,11 @@
 
 No issues to report
 
-1.Learn Wechat mini program backend cloudservice video.This work take me about 240 minutes.
+1.Almost finish the learning of  Wechat mini program backend cloudservice video.This work take me about 280 minutes.
+
+2.Finish the login page and complete data initialization. This work take me about 150 minutes.
+
+3.Improve the design of perconal page. Make it can show the profile picture, nickname and total coins . This work take me about 60 minutes.
 
 Signed by: Ye Wang,Yukun Su
 
