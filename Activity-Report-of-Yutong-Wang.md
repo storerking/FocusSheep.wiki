@@ -26,7 +26,15 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 6.I reviewed and moved the ISSUE "Database of user" to Done on April 10, 2024@8:42pm.
 
-7.I moved the ISSUE "The ME Page--3" to Done on April 10, 2024@10:34pm
+7.I moved the ISSUE "The ME Page--3" to Done on April 10, 2024@10:34pm.
+
+8.I solved the problem that after the user guidance is shown, it can't navigate to the focus page.
+
+5min
+
+9.I reviewed and moved the ISSUE "The Login Page--2" to Done on April 14, 2024@9:37pm.
+
+10.I moved the ISSUE "The integration test-1" to Review on April 14, 2024@9:56pm.
 
 Signed by:Shaoyi Zong，Zijin Wu,Yukun su, Yunfei Shang, Ye Wang
 
