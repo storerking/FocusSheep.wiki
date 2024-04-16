@@ -16,6 +16,22 @@ time : 10mins
 
 Signed by: Yutong Wang, Shaoyi Zong, Ye Wang, Yunfei Shang, Yukun Su
 
+4.I improved page _'Farm'_,I modified the parameters of the _'Farm'_ page.
+
+time : 40mins
+
+5.I built up a block for aniamls where they lives.I realized some cool functions,such as if I click the image of the animals,it can interact with you.Additionally,I have set the locked and unlocked states for the animals.Animals which are locked would not be displayed.
+
+time : 1h20mins
+
+6.I improved the page of 'Store',added the JavaScript properties to the page and made it looks better.I added _'Store_fence'_ page and _'Store_house'_ page into 'Store' page.However,I have not integrated it with the database yet.
+
+time : 1h30mins
+
+7.I modified the parameters of the _'Achievement'_ page.I added _'Achievement_sepcial'_ page and _'Achievement_normal'_ page into _'Achievement'_ page.
+
+time : 40mins
+
 **25.Mar-31.Mar**
 
 Issue:No issues to report!
