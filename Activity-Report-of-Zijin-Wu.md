@@ -14,8 +14,6 @@ time : 25mins
 
 time : 10mins
 
-Signed by: Yutong Wang, Shaoyi Zong, Ye Wang, Yunfei Shang, Yukun Su
-
 4.I improved page _'Farm'_,I modified the parameters of the _'Farm'_ page.
 
 time : 40mins
@@ -31,6 +29,8 @@ time : 1h30mins
 7.I modified the parameters of the _'Achievement'_ page.I added _'Achievement_sepcial'_ page and _'Achievement_normal'_ page into _'Achievement'_ page.
 
 time : 40mins
+
+Signed by: Yutong Wang, Shaoyi Zong, Ye Wang, Yunfei Shang, Yukun Su
 
 **25.Mar-31.Mar**
 
