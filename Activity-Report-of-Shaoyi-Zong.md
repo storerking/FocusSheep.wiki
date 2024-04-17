@@ -1,4 +1,4 @@
-**April 1 - April 14**
+**_April 1 - April 14_**
 
 1.Issue:Getting the user login screen cannot get the user avatar when integrated into the application body
 
@@ -12,7 +12,7 @@ Time:50min
 
 Signed by:Yutong Wang, Yunfei Shang,Zijin Wu, Ye wang,Yukun Su
 
-**March 25 - March 31**
+**_March 26 - March 31_**
 
 1.Issue: No issues to report!
 
@@ -22,7 +22,7 @@ Time: 550 min
 
 Signed by: Yutong Wang, Ye Wang, Yunfei Shang,Zijin Wu,Yukun Su
 
-**March 17 - March 25**
+**_March 17 - March 25_**
 
 1.Issue:No issues to report!
 
