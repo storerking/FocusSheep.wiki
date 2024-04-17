@@ -1,4 +1,4 @@
-**1.Apr\~14.Apr**
+**_April 1 - April 14_**
 
 Issue:No issues to report!
 
@@ -32,7 +32,7 @@ time : 40mins
 
 Signed by: Yutong Wang, Shaoyi Zong, Ye Wang, Yunfei Shang, Yukun Su
 
-**25.Mar-31.Mar**
+**_March 26 - March 31_**
 
 Issue:No issues to report!
 
@@ -46,7 +46,7 @@ time : 30mins
 
 Signed by: Yutong Wang, Shaoyi Zong，Yukun Su, Ye Wang, Yunfei Shang
 
-**17.Mar\~24.Mar**
+**_March 17 - March 24_**
 
 Issue:No issue to report!
 
