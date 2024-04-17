@@ -1,3 +1,31 @@
+**_April 15 - April 30_**
+
+Issue: No issues to report!
+
+Focus mode - The Count-up Page - Done
+
+1.I fixed the pop-up problem.
+
+5min
+
+2.I added a smooth  fadein animation to show when loading this page.
+
+15min
+
+3.I beautified the count-up page by adding a colorful background and containers.
+
+20min
+
+link: https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/43
+
+Login - Loading progress bar - Done
+
+4.I updated the page by adding a progress bar which is in accordance with the data loading progress.
+
+25min
+
+link: https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/42
+
 **_April 1 - April 14_**
 
 Issue: No issues to report!
