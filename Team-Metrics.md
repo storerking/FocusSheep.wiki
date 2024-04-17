@@ -14,10 +14,10 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 | Metrics | Group Feeling |
 |---------|---------------|
-| Team work |  |
-| Initiative |  |
-| Communication |  |
-| Collaboration |  |
+| Team work | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/1.png?sign=26a88f264ba2b8bac68ebfe9ee68d29f&t=1712883565 |
+| Initiative | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/1.png?sign=26a88f264ba2b8bac68ebfe9ee68d29f&t=1712883565 |
+| Communication | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/1.png?sign=26a88f264ba2b8bac68ebfe9ee68d29f&t=1712883565 |
+| Collaboration | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/0.png?sign=bbb72335a1172d3a853b056ecfa3941a&t=1712883506 |
 
 **_March 25 - March 31_**
 
@@ -25,7 +25,7 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/E2.png?sign=43b6cdf101bbadf0f5d5361dfa6708e3&t=1712885400
 
-**_burndown chart:_** 
+**_burndown chart:_**
 
 https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/2.png?sign=419909c905c17cc85d6119723b346a26&t=1712884355
 
@@ -38,11 +38,11 @@ https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/2.png?sign=419909c
 
 **_March 17 - March 25_**
 
-**_velocity:_** 
+**_velocity:_**
 
 https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/E1.png?sign=a53b064066477ae20bd722694d2d7992&t=1712885447
 
-**_burndown chart:_** 
+**_burndown chart:_**
 
 https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/111.png?sign=0c14fa1a2c47576879827696a9066aa8&t=1712884314
 
