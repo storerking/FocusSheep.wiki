@@ -1,4 +1,4 @@
-**April 1-April 14**
+**_April 1 - April 14_**
 
 issue：no issues to report
 
@@ -16,9 +16,9 @@ create other basic class
 
 link:[Other basic classes (#25) · 议题 · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · GitLab (drexel.edu)](https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/25)
 
-signed by:Yunfei Shang,Shaoyi Zong, Ye Wang
+signed by:Yunfei Shang,Shaoyi Zong, Ye Wang, Yutong Wang
 
-**March 25-March 31**
+**_March 26 - March 31_**
 
 issue：no issues to report
 
@@ -32,10 +32,10 @@ link：https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sh
 
 Signed by: Yutong Wang,Ye Wang,Zijin Wu,Shaoyi Zong, Yunfei Shang
 
-**March 19-March 25**
+**_March 19 - March 25_**
 
 issue：no issues to report
 
 I completed my studies on WeChat Mini Program development
 
-signed by：Shaoyi Zong, Ye Wang, Yunfei Shang,Zijin Wu
+signed by：Shaoyi Zong, Ye Wang, Yunfei Shang,Zijin Wu, Yutong Wang
