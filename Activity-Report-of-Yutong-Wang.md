@@ -128,12 +128,14 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 20 min
 
-4.I moved the issue "Basic frame" to Done on March 23, 2024 @ 6:00pm
+4.I finished studying the front-end and back0end knowledge of Wechat miniprogram development.
 
-5.I moved the issue "Focus Page--1" to Done on March 23, 2024 @ 6:05pm
+5.I moved the issue "Basic frame" to Done on March 23, 2024 @ 6:00pm
 
-6.I moved the ISSUE "Icons" to Done on March 25, 2024 @ 6:44 pm
+6.I moved the issue "Focus Page--1" to Done on March 23, 2024 @ 6:05pm
 
-7.I moved the ISSUE "The FARM Page--1" to Done on March 24, 2024 @ 9:37 pm
+7.I moved the ISSUE "Icons" to Done on March 25, 2024 @ 6:44 pm
+
+8.I moved the ISSUE "The FARM Page--1" to Done on March 24, 2024 @ 9:37 pm
 
 Signed by: Ye Wang, Shaoyi Zong, YuKun Su, Zijin Wu, Yunfei Shang
