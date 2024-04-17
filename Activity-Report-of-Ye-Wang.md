@@ -1,4 +1,4 @@
-**April 1-April 14**
+**_April 1 - April 14_**
 
 issue: no issue to report.
 
@@ -16,7 +16,7 @@ link: [The "Animal" Page (#33) · 议题 · CI102-103_SP24_LZ_SB_G4 / Sheep and 
 
 Signed by:Yutong Wang, Yunfei Shang,Zijin Wu,Yukun Su,Shaoyi Zong
 
-**March 25-March 31**
+**_March 26 - March 31_**
 
 issue： no issues to report.
 
@@ -30,7 +30,7 @@ link： https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-s
 
 Signed by: Yutong Wang,Shaoyi Zong，Yukun Su, Yunfei Shang,Zijin Wu
 
-**March 19-March 25**
+**_March 17 - March 25_**
 
 issue: no issues to report.
 
