@@ -1,16 +1,16 @@
-**April 1 -April 14**
+**_April 1 -April 14_**
 
 No issues to report
 
-1.Almost finish the learning of  Wechat mini program backend cloudservice video.This work take me about 280 minutes.
+1.Almost finish the learning of Wechat mini program backend cloudservice video.This work take me about 280 minutes.
 
 2.Finish the login page and complete data initialization. This work take me about 150 minutes.
 
 3.Improve the design of perconal page. Make it can show the profile picture, nickname and total coins . This work take me about 60 minutes.
 
-Signed by: Ye Wang,Yukun Su，Shaoyi Zong,
+Signed by: Ye Wang,Yukun Su, Shaoyi Zong, Yutong Wang, Zijin Wu
 
-**March 25 - March 31**
+**_March 26 - March 31_**
 
 issues:No issues to report!
 
@@ -20,7 +20,7 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 Signed by: Yutong Wang,Zijin Wu,Shaoyi Zong，Yukun Su, Ye Wang
 
-**March 17 - March 25**
+**_March 17 - March 25_**
 
 Issue:No issues to report!
 
