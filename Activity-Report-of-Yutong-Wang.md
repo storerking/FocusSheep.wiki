@@ -8,7 +8,7 @@ Focus mode - The Count-up Page - Done
 
 5min
 
-2.I added a smooth  fadein animation to show when loading this page.
+2.I added a smooth fadein animation to show when loading this page.
 
 15min
 
@@ -66,7 +66,7 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 Signed by:Shaoyi Zong，Zijin Wu,Yukun su, Yunfei Shang, Ye Wang
 
-**_March 25 - March 31_**
+**_March 26 - March 31_**
 
 Issue: No issues to report!
 
