@@ -8,7 +8,7 @@ No issues to report
 
 3.Improve the design of perconal page. Make it can show the profile picture, nickname and total coins . This work take me about 60 minutes.
 
-Signed by: Ye Wang,Yukun Su
+Signed by: Ye Wang,Yukun Su，Shaoyi Zong,
 
 **March 25 - March 31**
 
