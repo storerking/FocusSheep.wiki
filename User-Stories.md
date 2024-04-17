@@ -58,7 +58,7 @@ Acceptance Criteria:
 
 \-I consider staying in the app without exiting or using it in the background until the end of the focus mode as a successful focus; otherwise, it is considered a failed focus.
 
-\-When I successfully focus, I expect the chosen animal to arrive at the farm; otherwise, the animal will not reach the farm.
+\-When I successfully focus, I will get coins as rewards.
 
 **Size: M MUST**
 
@@ -98,7 +98,7 @@ Acceptance Criteria:
 
 \-I can freely decorate my farm.
 
-\-I can accquire new animals through the focus mode or the store.
+\-I can accquire new animals through the store.
 
 \-I can interact with my animals.
 
@@ -112,7 +112,7 @@ As a user, I want my farm to provide me with enough freshness.
 
 Acceptance Criteria:
 
-\-I want multiple types of animals on my farm, each with different subspecies.
+\-I want multiple types of animals on my farm.
 
 \-I want rare hidden animals to be present on my farm.
 
