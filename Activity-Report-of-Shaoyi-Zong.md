@@ -1,6 +1,7 @@
 **_April 15 - April 30_**
 
-issues:
+issues:This cloud function can't interface with our theme code
+I wrote the cloud function code for adding and subtracting the amount of gold coins in the wechat small program.After discussion we decide to discard it and use it as template code.
 
 **_April 1 - April 14_**
 
@@ -18,7 +19,7 @@ Signed by:Yutong Wang, Yunfei Shang,Zijin Wu, Ye wang,Yukun Su
 
 **_March 26 - March 31_**
 
-1.Issue: No issues to report!
+Issue: No issues to report!
 
 I studied the knowledge about Wechat small program development of back-end for development of the database in the future.
 
@@ -28,7 +29,7 @@ Signed by: Yutong Wang, Ye Wang, Yunfei Shang,Zijin Wu,Yukun Su
 
 **_March 17 - March 25_**
 
-1.Issue:No issues to report!
+Issue:No issues to report!
 
 I studied the basic knowledge about Wechat small program development of front-end which to be used for the docking of the front-end and back-end of Wechat small program in the future.
 
