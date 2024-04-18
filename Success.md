@@ -2,19 +2,19 @@
 
 **Definition of Sucess:**
 
-1.Delivery on time: The project is released and launched on WeChat mini program as planned, ensuring the completion of development and testing work within the scheduled time
+1.Delivery on time: The project is released and launched on WeChat mini program as planned, ensuring the completion of development and testing work within the scheduled time.
 
 2\. User satisfaction: Obtain positive feedback and evaluation from users, and they are satisfied with the UI interface, interaction system, farm incentive system, and focus mode of the project.
 
-3.Project completion: All basic functions of the project have been successfully completed according to the plan, and some bonus functions can be completed as well
+3.Project completion: All basic functions of the project have been successfully completed according to the plan, and some bonus functions can be completed as well.
 
-4.Team satisfaction: Team members have good cooperation and communication during the project process, and the team is highly satisfied with the product
+4.Team satisfaction: Team members have good cooperation and communication during the project process, and the team is highly satisfied with the product.
 
-5\. Product functional effect: The product effectively helps users improve their focus and time management abilities, and users cultivate their focus through the use of the product
+5\. Product functional effect: The product effectively helps users improve their focus and time management abilities, and users cultivate their focus through the use of the product.
 
-6\. Product profitability: Products achieve profitability through advertising
+6\. Product profitability: Products achieve profitability through advertising.
 
-7\. Product development cost: Control product development costs within a reasonable range, minimize development costs while ensuring quality, and ensure return on investment
+7\. Product development cost: Control product development costs within a reasonable range, minimize development costs while ensuring quality, and ensure return on investment.
 
 **Sucess Slide:**
 
@@ -27,7 +27,6 @@
 | product fuctional effect | 4 |
 | product profitability | 2 |
 | product development cost | 1 |
-
 
 Group Member:
 
@@ -42,4 +41,3 @@ Zijin Wu
 Shaoyi Zong
 
 Yukun Su
-
