@@ -2,9 +2,13 @@
 
 issues: no issue to report
 
-Guidance: the picture of guidance
+Guidance: guidance poster
 
-link: 
+1.I redesigned our guidelines so that new users can clearly understand the functionality of each page of our applet when they first enter it.
+
+50m
+
+link: [Guidance poster (#41) · 议题 · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · GitLab (drexel.edu)](https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/41)
 
 **_April 1 - April 14_**
 
