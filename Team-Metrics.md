@@ -10,6 +10,8 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_velocity:_**
 
+https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/vell.png?sign=bb963dd87f141eca0f1c5683ed7b5348&t=1713408945
+
 **_burndown chart:_**
 
 | Metrics | Group Feeling |
