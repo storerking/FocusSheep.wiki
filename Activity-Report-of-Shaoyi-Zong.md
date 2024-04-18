@@ -4,6 +4,7 @@ issues:This cloud function can't interface with our theme code
 I wrote the cloud function code for adding and subtracting the amount of gold coins in the wechat small program.After discussion we decide to discard it and use it as template code.
 
 Time:350min
+Signed by:
 
 **_April 1 - April 14_**
 
