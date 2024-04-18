@@ -4,13 +4,14 @@ issues:This cloud function can't interface with our theme code
 I wrote the cloud function code for adding and subtracting the amount of gold coins in the wechat small program.After discussion we decide to discard it and use it as template code.
 
 Time:350min
+
 **_April 1 - April 14_**
 
 1.Issue:Getting the user login screen cannot get the user avatar when integrated into the application body
 
 I completed the selection of avatar and nickname for the first login user of wechat mini program, and recorded the user data and the initial number of gold coins into the database.
 
-Time:170min
+Time:230min
 
 2.Yutong Wang and I completed the docking work between the user login information access interface and the overall mini program.The problem that the avatar could not be obtained from the integration of the user information page was caused by the inconsistency of the version, which has been solved.
 
