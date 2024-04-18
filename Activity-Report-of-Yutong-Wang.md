@@ -26,9 +26,15 @@ Login - Loading progress bar - Done
 
 link: https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/42
 
-5.I uploaded the user guidance poster
+5.I uploaded the user guidance poster created by Ye Wang
 
 5min
+
+6.I reviewed moved the ISSUE "Guidance poster" to Done on April 17, 2024@9:35pm.
+
+7\. I reviewed and tested the page integrated by Login Page and Loading Page created by Yunfei Shang.
+
+8.
 
 **_April 1 - April 14_**
 
