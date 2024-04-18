@@ -1,3 +1,7 @@
+**_April 15 - April 30_**
+
+issues:
+
 **_April 1 - April 14_**
 
 1.Issue:Getting the user login screen cannot get the user avatar when integrated into the application body
