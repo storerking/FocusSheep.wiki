@@ -3,6 +3,7 @@
 issues:This cloud function can't interface with our theme code
 I wrote the cloud function code for adding and subtracting the amount of gold coins in the wechat small program.After discussion we decide to discard it and use it as template code.
 
+Time:350min
 **_April 1 - April 14_**
 
 1.Issue:Getting the user login screen cannot get the user avatar when integrated into the application body
