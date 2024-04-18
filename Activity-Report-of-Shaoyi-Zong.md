@@ -20,7 +20,7 @@ Time:230min
 Time:50min
 3.I reviewed Loading progress bar and remove it to done.
 Time: 30min
-link:
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/42
 
 Signed by:Yutong Wang, Yunfei Shang,Zijin Wu, Ye wang,Yukun Su
 
