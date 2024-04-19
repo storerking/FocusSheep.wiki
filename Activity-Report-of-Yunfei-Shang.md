@@ -1,6 +1,20 @@
 **_April 15 - April 30_**
 
-issues:
+issues:No issues to report
+
+1.Update the login page, and make our data base better.After this work, we can get the data from the cloud more convenient, and the login page use the data from the app.js, which makes it more simplify.This work cost me 2 hours.
+
+2.Correct the bug in the index.js page, and make it can show the correcft time.This work cost me 1 hours.
+
+3.Optimize the personal page. And now it can use the data from app.js. The code of this page become more  simplify.This work cost me 1 hours.
+
+4.Optimize the issue of data initialization. Without this work, if the user login before the data initialization, our program can't get the information of the user. After this optimization, I remove the login page and use a loading page and a registration page to replace it.This work cost me 4 hours.
+
+5.Complete the integration between the front-end and back-end databases of the positive timing and countdown page.This wok cost me 6 hours.
+
+6.Complete the integration between the front-end and back-end databases of the store page.This wok cost me 4 hours.
+
+Signed by:
 
 **_April 1 -April 14_**
 
