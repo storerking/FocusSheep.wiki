@@ -8,7 +8,7 @@ Write onHide, implemented a pop-up when focus failed, and set variables to refle
 
 3h23m
 
-Signed by：Zijin Wu,
+Signed by：Zijin Wu, Yunfei Shang, Yutong Wang,
 
 **_April 1 - April 14_**
 
