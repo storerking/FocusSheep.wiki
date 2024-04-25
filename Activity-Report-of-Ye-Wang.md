@@ -10,6 +10,14 @@ Guidance: guidance poster
 
 link: [Guidance poster (#41) · 议题 · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · GitLab (drexel.edu)](https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/41)
 
+script：the script of mvp pre
+
+1.I wrote a draft of our team's Week 10 mvp presentation.
+
+2h
+
+signed by:
+
 **_April 1 - April 14_**
 
 issue: no issue to report.
