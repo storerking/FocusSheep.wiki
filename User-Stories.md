@@ -122,17 +122,17 @@ Acceptance Criteria:
 
 **Size: L SHOULD**
 
-**_Friend's Farm Sharing_**
+**_Friend's ranking_**
 
-As a user, I want to be able to view my friends' farms and have them see mine.
+As a user, I want to be able to view ranking lists
 
 Acceptance Criteria:
 
-\-I want to be able to visit my friends' farms.
+\-There should be different ranking pages including the rank of total focus time, total coins and so on
 
-\-I can share my farm with friends or on WeChat Moments.
+\-The list should show user nickname, avatar, the ranking index and ranking indicators
 
-**Size: M COULD**
+**Size: M MUST**
 
 **_Achievement System_**
 
