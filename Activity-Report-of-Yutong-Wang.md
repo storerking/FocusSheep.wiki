@@ -1,4 +1,4 @@
-**_April 15 - April 30_**
+**_April 15 - April 28_**
 
 Issue: No issues to report!
 
@@ -30,11 +30,23 @@ link: https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-she
 
 5min
 
-6.I reviewed moved the ISSUE "Guidance poster" to Done on April 17, 2024@9:35pm.
+6.I reviewed and moved the ISSUE "Guidance poster" to Done on April 17, 2024@9:35pm.
 
 7\. I reviewed and tested the page integrated by Login Page and Loading Page created by Yunfei Shang.
 
-8.
+8.I reviewed and tested the focus page whose life cycle has been developed.
+
+9.I moved the ISSUE "The Focus Page--3" to Done on April 23,2024@10:41pm.
+
+10.I reviewed and moved the ISSUE "The Farm Page--3" to Done on April 24,2024@9:53pm.
+
+11.I reviewed and moved the ISSUE "AV Script" to Done on April 25,2024@8:31pm.
+
+12.I reviewed and moved the ISSUE "Presentation PPT" to Done on April 25,2024@10:57pm.
+
+13.I reviewed and moved the ISSUE "Ranking Page" to Done on April 25,2024@11:12pm.
+
+Signed by:
 
 **_April 1 - April 14_**
 
