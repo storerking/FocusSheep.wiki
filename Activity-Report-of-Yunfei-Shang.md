@@ -1,4 +1,4 @@
-**_April 15 - April 30_**
+**_April 15 - April 28_**
 
 issues:No issues to report
 
@@ -18,7 +18,7 @@ issues:No issues to report
 
 8.Complete the charts function in me page. This wok cost me 1.5 hours.
 
-Signed by:
+Signed by: Yutong Wang
 
 **_April 1 -April 14_**
 
