@@ -1,7 +1,6 @@
-**_April 15 - April 30_**
+**_April 15 - April 28_**
 
-issues:This cloud function can't interface with our theme code
-I wrote the cloud function code for adding and subtracting the amount of gold coins in the wechat small program.After discussion we decide to discard it and use it as template code.
+issues:This cloud function can't interface with our theme code I wrote the cloud function code for adding and subtracting the amount of gold coins in the wechat small program.After discussion we decide to discard it and use it as template code.
 
 Time:350min
 
@@ -17,8 +16,7 @@ Time:230min
 
 2.Yutong Wang and I completed the docking work between the user login information access interface and the overall mini program.The problem that the avatar could not be obtained from the integration of the user information page was caused by the inconsistency of the version, which has been solved.
 
-Time:50min
-3.I reviewed Loading progress bar and remove it to done.
+Time:50min 3.I reviewed Loading progress bar and remove it to done.
 
 Time: 30min
 
