@@ -1,6 +1,16 @@
 **_April 15 - April 28_**
 
-issues:
+issues:No issues to report!
+
+1.I have implemented that when users purchase animals that were not previously purchased on the _'Store'_ page, when they return to the _'Farm'_ page again, the _'Farm'_ page can display the newly purchased animal.
+
+time : 30mins
+
+2.I have implemented that when users purchase skins for fences or houses on the _'Store'_ page, the houses and fences on the _'Farm'_ page can be immediately changed to the newly purchased skins.
+
+time : 1h
+
+Signed by:
 
 **_April 1 - April 14_**
 
