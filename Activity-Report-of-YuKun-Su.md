@@ -1,6 +1,14 @@
 **_April 15 - April 30_**
 
-issues:
+issues:no issues to report
+
+focus system:onHide 
+
+Write onHide, implemented a pop-up  when focus failed, and set variables to reflect whether focus failed or not
+
+3h23m
+
+signed by：
 
 **_April 1 - April 14_**
 
