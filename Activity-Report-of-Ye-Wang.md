@@ -16,7 +16,7 @@ script：the script of mvp pre
 
 2h
 
-signed by:Yutong Wang,Zijin Wu,Yunfei Shang,Yukun su
+signed by:Yutong Wang,Zijin Wu,Yunfei Shang,Yukun su，Shaoyi Zong
 
 **_April 1 - April 14_**
 
