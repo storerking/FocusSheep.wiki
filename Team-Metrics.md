@@ -23,7 +23,7 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_velocity:_**
 
-https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/vell.png?sign=bb963dd87f141eca0f1c5683ed7b5348&t=1713408945
+https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/blob/development/05915d8020279b879c1f64dd927f94f.png?ref_type=heads
 
 **_burndown chart:_**
 
@@ -40,7 +40,7 @@ https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/b
 
 **_velocity:_**
 
-https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/E2.png?sign=43b6cdf101bbadf0f5d5361dfa6708e3&t=1712885400
+https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/blob/development/764900d4a3f38668f15a76852b86e57.png?ref_type=heads
 
 **_burndown chart:_**
 
@@ -57,7 +57,7 @@ https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/b
 
 **_velocity:_**
 
-https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/E1.png?sign=a53b064066477ae20bd722694d2d7992&t=1712885447
+https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/blob/development/ebb2cafed06ec7a03fda7288b66a6f2.png?ref_type=heads
 
 **_burndown chart:_**
 
