@@ -6,6 +6,19 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_PS: We have trouble in adding images, so we use the URL instead_**
 
+**_April 14 - April 28_**
+
+**_velocity:_**
+
+**_burndown chart:_**
+
+| Metrics | Group Feeling |
+|---------|---------------|
+| Team work | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/1.png?sign=26a88f264ba2b8bac68ebfe9ee68d29f&t=1712883565 |
+| Initiative | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/0.png?sign=bbb72335a1172d3a853b056ecfa3941a&t=1712883506 |
+| Communication | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/0.png?sign=bbb72335a1172d3a853b056ecfa3941a&t=1712883506 |
+| Collaboration | https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/1.png?sign=26a88f264ba2b8bac68ebfe9ee68d29f&t=1712883565 |
+
 **_April 1 - April 14_**
 
 **_velocity:_**
