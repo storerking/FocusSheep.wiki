@@ -1,16 +1,18 @@
 **_April 15 - April 28_**
 
 issues:This cloud function can't interface with our theme code I wrote the cloud function code for adding and subtracting the amount of gold coins in the wechat small program.After discussion we decide to discard it and use it as template code.
-
 Time:350min
+1.I completed the ppt production of team mvp.
+Time:200min
+
 
 Signed by:Zijin Wu, Yunfei Shang, Yutong Wang
 
 **_April 1 - April 14_**
 
-1.Issue:Getting the user login screen cannot get the user avatar when integrated into the application body
+Issue:Getting the user login screen cannot get the user avatar when integrated into the application body
 
-I completed the selection of avatar and nickname for the first login user of wechat mini program, and recorded the user data and the initial number of gold coins into the database.
+1.I completed the selection of avatar and nickname for the first login user of wechat mini program, and recorded the user data and the initial number of gold coins into the database.
 
 Time:230min
 
@@ -28,7 +30,7 @@ Signed by:Yutong Wang, Yunfei Shang,Zijin Wu, Ye wang,Yukun Su
 
 Issue: No issues to report!
 
-I studied the knowledge about Wechat small program development of back-end for development of the database in the future.
+1.I studied the knowledge about Wechat small program development of back-end for development of the database in the future.
 
 Time: 550 min
 
@@ -38,7 +40,7 @@ Signed by: Yutong Wang, Ye Wang, Yunfei Shang,Zijin Wu,Yukun Su
 
 Issue:No issues to report!
 
-I studied the basic knowledge about Wechat small program development of front-end which to be used for the docking of the front-end and back-end of Wechat small program in the future.
+1.I studied the basic knowledge about Wechat small program development of front-end which to be used for the docking of the front-end and back-end of Wechat small program in the future.
 
 Time:340 min
 
