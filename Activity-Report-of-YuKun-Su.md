@@ -2,11 +2,19 @@
 
 issues:no issues to report
 
-focus system:onHide
+focus system:onHide 
 
 Write onHide, implemented a pop-up when focus failed, and set variables to reflect whether focus failed or not
 
 3h23m
+
+modify the document（5，6）
+
+2h41m
+
+Finish clicking on the animal avatar to jump to the profile
+
+3h10m
 
 Signed by：Zijin Wu, Yunfei Shang, Yutong Wang,Shaoyi Zong
 
