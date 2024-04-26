@@ -2,7 +2,7 @@
 
 issues:no issues to report
 
-focus system:onHide 
+focus system:onHide
 
 Write onHide, implemented a pop-up when focus failed, and set variables to reflect whether focus failed or not
 
@@ -16,7 +16,7 @@ Finish clicking on the animal avatar to jump to the profile
 
 3h10m
 
-Signed by：Zijin Wu, Yunfei Shang, Yutong Wang,Shaoyi Zong
+Signed by：Zijin Wu, Yunfei Shang, Yutong Wang,Shaoyi Zong, Ye Wang
 
 **_April 1 - April 14_**
 
