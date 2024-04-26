@@ -18,7 +18,7 @@ issues:No issues to report
 
 8.Complete the charts function in me page. This wok cost me 1.5 hours.
 
-Signed by: Yutong Wang,Zijin Wu,Shaoyi Zong
+Signed by: Yutong Wang,Zijin Wu,Shaoyi Zong, Ye Wang
 
 **_April 1 -April 14_**
 
