@@ -46,7 +46,9 @@ link: https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-she
 
 13.I reviewed and moved the ISSUE "Ranking Page" to Done on April 25,2024@11:12pm.
 
-14.I reviewed and moved the ISSUE "Animal Page" to Done on April 28@,20249:31pm.
+14.I reviewed and moved the ISSUE "Animal Page" to Done on April 28,2024@9:31pm.
+
+15.I finished the ISSUE "Integration test--2" and moved it to Review on April 28,2024@9:43pm
 
 Signed by:Zijin Wu, Yunfei Shang,Yukun su,Shaoyi Zong, Ye Wang
 
