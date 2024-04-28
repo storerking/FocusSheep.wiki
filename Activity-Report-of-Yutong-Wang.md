@@ -46,6 +46,8 @@ link: https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-she
 
 13.I reviewed and moved the ISSUE "Ranking Page" to Done on April 25,2024@11:12pm.
 
+14.I reviewed and moved the ISSUE "Animal Page" to Done on April 28@,20249:31pm.
+
 Signed by:Zijin Wu, Yunfei Shang,Yukun su,Shaoyi Zong, Ye Wang
 
 **_April 1 - April 14_**
