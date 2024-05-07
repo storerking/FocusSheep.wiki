@@ -4,13 +4,17 @@ Issue: No issues to report!
 
 1.We finished our MVP video.
 
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/55
+
 2.I reviewed and moved the ISSUE "MVP" video to Done on April 29,2024 @10:35pm
 
 Focus mode - Server Timestamp - Review
 
 2.I wrote 2 cloud functions to send timestamps to the server and compare the actual and expected time period to detect any cheat behaviour.
 
-65min
+85min
+
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/56
 
 Achievement System - Achievement Page - Done
 
@@ -18,7 +22,9 @@ Achievement System - Achievement Page - Done
 
 20min
 
-4.
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/57
+
+4. 
 
 **_April 15 - April 28_**
 
