@@ -1,3 +1,25 @@
+**_April 29 - May 18_**
+
+Issue: No issues to report!
+
+1.We finished our MVP video.
+
+2.I reviewed and moved the ISSUE "MVP" video to Done on April 29,2024 @10:35pm
+
+Focus mode - Server Timestamp - Review
+
+2.I wrote 2 cloud functions to send timestamps to the server and compare the actual and expected time period to detect any cheat behaviour.
+
+65min
+
+Achievement System - Achievement Page - Done
+
+3.I modified the front-end layout of the 3 achievement pages
+
+20min
+
+4.
+
 **_April 15 - April 28_**
 
 Issue: No issues to report!
