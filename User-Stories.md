@@ -160,7 +160,23 @@ Acceptance Criteria:
 
 \-I can see the introduction of every animal
 
-**Size: S MUST**
+\-Each animal should have its life cycle
+
+**Size: M MUST**
+
+**_Lotto System_**
+
+As a user, I want to have more ways to get animals and other rewards, so I need a lotto system.
+
+Acceptance Criteria:
+
+\-I can see the possibility of all possible rewards in the lotto
+
+\-I can know how many times I've drawn
+
+\-I can use coins to draw lottos
+
+**Size S COULD**
 
 Group Member:
 
