@@ -1,6 +1,6 @@
 **_April 29 - May 18_**
 
-Issue: No issues to report!
+Issue: The achievement system has a weird bug. Once an achievement is unlocked, the console table can print the rignt time_ach list, but in the database the value isn't changed.
 
 1.We finished our MVP video.
 
@@ -12,7 +12,7 @@ Focus mode - Server Timestamp - Review
 
 2.I wrote 2 cloud functions to send timestamps to the server and compare the actual and expected time period to detect any cheat behaviour.
 
-85min
+2h
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/56
 
@@ -24,7 +24,25 @@ Achievement System - Achievement Page - Done
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/57
 
-4. 
+4.I designed the basic judging function of time achievement but it failed to change the value in the database even when my code is perfectly right.
+
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/32
+
+5h
+
+5.I added a small button on the index page allowing users to give feedback, front-end only
+
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/60
+
+1h
+
+6.I reviewed the ISSUE "Farm Page--4" and moved it to Done on May 8,2024@10:34am
+
+7.I reviewed the ISSUE "Achievement Icon" and moved it to Done on May 9,2024@18:45am
+
+8.
+
+Signed by:
 
 **_April 15 - April 28_**
 
