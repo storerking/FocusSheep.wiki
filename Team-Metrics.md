@@ -23,7 +23,11 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_velocity:_**
 
+https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/blob/development/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20240510113851.png?ref_type=heads
+
 **_burndown chart:_**
+
+https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/blob/development/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20240510113900.png?ref_type=heads
 
 | Metrics | Group Feeling |
 |---------|---------------|
