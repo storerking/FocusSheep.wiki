@@ -40,7 +40,9 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 7.I reviewed the ISSUE "Achievement Icon" and moved it to Done on May 9,2024@18:45am
 
-8.
+8.I reviewed the ISSUE "Focus Page--4" and moved it to Done on May 10,2024@8:34pm
+
+9.
 
 Signed by:
 
