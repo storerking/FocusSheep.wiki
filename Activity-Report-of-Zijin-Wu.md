@@ -1,5 +1,17 @@
 **_April 29 - May 18_**
 
+issues:No issue to report!
+
+1.I participated in the production of a video showcasing the MVP. I am responsible for editing and refining the recorded videos.
+
+time : 1h20min
+
+2.I improved the code for _'Farm'_ Page to make its format more concise and organized, and to increase its running speed.
+
+time : 1h
+
+Signed by:
+
 **_April 15 - April 28_**
 
 issues:No issues to report!
