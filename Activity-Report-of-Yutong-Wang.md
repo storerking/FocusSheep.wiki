@@ -50,7 +50,13 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 2h
 
-12. 
+Focus Mode - onHide Improve - Review
+
+12.I improved the previous onHide(), allowing user to get back to the countdown within 10s after the onHide() is triggered.
+
+2.5h
+
+13.
 
 Signed by: Ye Wang
 
