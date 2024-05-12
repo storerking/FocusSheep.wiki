@@ -1,5 +1,21 @@
 **_April 29 - May 18_**
 
+issue: no issue to report
+
+Achievement:  icons of achievements
+
+1.I retraced the icons to match our achievements.
+
+1h
+
+Me: Animal map page
+
+1.I have re-landscaped the Animal map page, adding three categories: Common animals, Rare Animals, Legendary animals, and expanded each category to four animals.
+
+2h
+
+signed by:
+
 **_April 15 - April 28_**
 
 issues: no issue to report
