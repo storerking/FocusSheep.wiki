@@ -56,7 +56,11 @@ Focus Mode - onHide Improve - Review
 
 2.5h
 
-13.
+13.I revied and moved the ISSUE "Animal death" and moved it to Done on May 15,2024@22:15pm.
+
+14.I revied and moved the ISSUE "Farm Page--4" and moved it to Done on May 15,2024@22:21pm.
+
+15.I revied and moved the ISSUE "Lotto Page--2" and moved it to Done on May 15,2024@22:30pm.
 
 Signed by: Ye Wang
 
