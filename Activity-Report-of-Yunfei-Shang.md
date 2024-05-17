@@ -1,5 +1,11 @@
 **_April 29 - May 18_**
 
+issues:No issues to report
+
+1.correct some bugs in our programs, try to solve the problem of Interrupt timing when black screen appears.
+It cost me 4 hours.
+2.Develop backend integration for achievement functionality. It cost me 4 hours.
+
 **_April 15 - April 28_**
 
 issues:No issues to report
