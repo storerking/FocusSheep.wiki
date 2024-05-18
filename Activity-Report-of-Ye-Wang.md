@@ -2,7 +2,7 @@
 
 issue: no issue to report
 
-Achievement:  icons of achievements
+Achievement: icons of achievements
 
 1.I retraced the icons to match our achievements.
 
@@ -13,6 +13,12 @@ Me: Animal map page
 1.I have re-landscaped the Animal map page, adding three categories: Common animals, Rare Animals, Legendary animals, and expanded each category to four animals.
 
 2h
+
+Focus Page: countup page
+
+1.I tried to add the onHide function to this page so it can stop his focus when user leave this page but I failed.
+
+4.5h
 
 signed by:
 
