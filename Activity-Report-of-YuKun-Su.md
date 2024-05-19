@@ -1,5 +1,17 @@
 **_April 29 - May 18_**
 
+**_issues:no issues to report_**
+
+**_focus system:_**[Feedback System](https://m3labdatafed.mem.drexel.edu/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/60)
+
+A lottery interface has been created where you can use the coins you focus on to win prizes
+
+4h56m
+
+Participated in the production of the demo video
+
+Signed by：
+
 **_April 15 - April 28_**
 
 issues:no issues to report
