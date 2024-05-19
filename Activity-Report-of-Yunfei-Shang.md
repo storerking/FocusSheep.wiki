@@ -2,9 +2,7 @@
 
 issues:No issues to report
 
-1.correct some bugs in our programs, try to solve the problem of Interrupt timing when black screen appears.
-It cost me 4 hours.
-2.Develop backend integration for achievement functionality. It cost me 4 hours.
+1.correct some bugs in our programs, try to solve the problem of Interrupt timing when black screen appears. It cost me 4 hours. 2.Develop backend integration for achievement functionality. It cost me 4 hours.
 
 **_April 15 - April 28_**
 
@@ -26,7 +24,7 @@ issues:No issues to report
 
 8.Complete the charts function in me page. This wok cost me 1.5 hours.
 
-Signed by: Yutong Wang,Zijin Wu,Shaoyi Zong, Ye Wang
+Signed by: Yutong Wang,Zijin Wu,Shaoyi Zong, Ye Wang，Yukun Su
 
 **_April 1 -April 14_**
 
