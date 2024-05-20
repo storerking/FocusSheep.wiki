@@ -1,4 +1,5 @@
 **_April 29 - May 18_**
+
 Issue: No issues to report!
 
 1.I completed the beautification of the countdown page and the text beautification of the timing interface.
@@ -41,7 +42,6 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 Signed by:Yutong Wang, Yunfei Shang,Zijin Wu, Ye wang,Yukun Su
 
 **_March 26 - March 31_**
-
 
 Issue: No issues to report!
 
