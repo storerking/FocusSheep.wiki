@@ -10,6 +10,10 @@ time : 1h20min
 
 time : 1h
 
+3.I have added many new interactive features to the _'farm'_ page, such as adding a status value to display the real-time status of small animals, and adding a feeding function where you can feed small animals to increase their status value. I also set up a display bar for the number of lambs. When the status value changes, the number of lambs will change.
+
+time : 6h
+
 Signed by: Ye Wang
 
 **_April 15 - April 28_**
