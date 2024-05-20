@@ -1,4 +1,11 @@
 **_April 29 - May 18_**
+Issue: No issues to report!
+
+1.I completed the beautification of the countdown page and the text beautification of the timing interface.
+Time: 150 min
+I wrote a function that will kill one of the farm animals with more than 5 animals if the user fails to focus. The purpose of this function is to motivate the user to stay focused and not give up easily.
+Time: 200 min
+signed by:
 
 **_April 15 - April 28_**
 
