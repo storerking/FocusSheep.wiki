@@ -66,7 +66,7 @@ I compiled and implemented the code about user onboarding
 
 link：https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/10
 
-Signed by: Yutong Wang,Ye Wang,Zijin Wu,Shaoyi Zong, Yunfei Shang
+Signed by: Yutong Wang,Ye Wang,Zijin Wu,Shaoyi Zong, Yunfei Shang, Yufei Shang
 
 **_March 19 - March 25_**
 
@@ -74,4 +74,4 @@ issue：no issues to report
 
 I completed my studies on WeChat Mini Program development
 
-signed by：Shaoyi Zong, Ye Wang, Yunfei Shang,Zijin Wu, Yutong Wang
+signed by：Shaoyi Zong, Ye Wang, Yunfei Shang,Zijin Wu, Yutong Wang, Yufei Shang
