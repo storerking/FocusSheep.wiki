@@ -2,7 +2,7 @@
 
 **_issues:no issues to report_**
 
-**_focus system:_**[Feedback System](https://m3labdatafed.mem.drexel.edu/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/60)
+**_focus system:_**[Feedback System](https://m3labdatafed.mem.drexel.edu/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/60 "Feedback System")
 
 A lottery interface has been created where you can use the coins you focus on to win prizes
 
@@ -10,7 +10,7 @@ A lottery interface has been created where you can use the coins you focus on to
 
 Participated in the production of the demo video
 
-Signed by：
+Signed by：Ye Wang
 
 **_April 15 - April 28_**
 
