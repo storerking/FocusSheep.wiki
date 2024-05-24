@@ -16,6 +16,8 @@ issues:No issues to report
 
 2.Develop backend integration for achievement functionality. It cost me 4 hours.
 
+Signed by: Yutong Wang, Yukun Su, Shaoyi Zong, Ye Wang, Zijin Wu
+
 **_April 15 - April 28_**
 
 issues:No issues to report
