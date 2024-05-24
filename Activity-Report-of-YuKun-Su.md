@@ -1,3 +1,5 @@
+**_May 19 - June 9_**
+
 **_April 29 - May 18_**
 
 **_issues:no issues to report_**
@@ -10,7 +12,7 @@ A lottery interface has been created where you can use the coins you focus on to
 
 Participated in the production of the demo video
 
-Signed by：Ye Wang
+Signed by：Yutong Wang
 
 **_April 15 - April 28_**
 
