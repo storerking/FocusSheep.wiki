@@ -40,7 +40,7 @@ Time: 30min
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/42
 
-Signed by:Yutong Wang, Yunfei Shang,Zijin Wu, Ye wang,Yukun Su
+Signed by:Yutong Wang, Yunfei Shang,Zijin Wu, Ye wang,Yukun Su, Yufei Shang
 
 **_March 26 - March 31_**
 
@@ -50,7 +50,7 @@ Issue: No issues to report!
 
 Time: 550 min
 
-Signed by: Yutong Wang, Ye Wang, Yunfei Shang,Zijin Wu,Yukun Su
+Signed by: Yutong Wang, Ye Wang, Yunfei Shang,Zijin Wu,Yukun Su, Yufei Shang
 
 **_March 17 - March 25_**
 
