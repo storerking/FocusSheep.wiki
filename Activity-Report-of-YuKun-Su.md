@@ -1,8 +1,12 @@
 **_May 19 - June 9_**
 
+issues:no issues to report
+
+1.
+
 **_April 29 - May 18_**
 
-**_issues:no issues to report_**
+issues:no issues to report
 
 **_focus system:_**[Feedback System](https://m3labdatafed.mem.drexel.edu/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/60 "Feedback System")
 
@@ -12,7 +16,7 @@ A lottery interface has been created where you can use the coins you focus on to
 
 Participated in the production of the demo video
 
-Signed by：Yutong Wang,Shaoyi Zong
+Signed by：Yutong Wang,Shaoyi Zong, Zijin Wu, Ye Wang, Yunfei Shang
 
 **_April 15 - April 28_**
 
