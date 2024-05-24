@@ -1,5 +1,9 @@
 **_May 19 - June 9_**
 
+issue: no issue to report.
+
+1\. After a joint discussion, I provided relevant opinions on animal interaction, and finally settled on the interaction model.
+
 **_April 29 - May 18_**
 
 issue: no issue to report
@@ -22,7 +26,7 @@ Focus Page: countup page
 
 4.5h
 
-signed by:Yukun Su,Shaoyi Zong
+signed by:Yukun Su
 
 **_April 15 - April 28_**
 
