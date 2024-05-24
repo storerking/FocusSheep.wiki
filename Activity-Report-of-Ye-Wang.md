@@ -2,7 +2,11 @@
 
 issue: no issue to report.
 
-1\. After a joint discussion, I provided relevant opinions on animal interaction, and finally settled on the interaction model.
+Freshness of farm - Animal interaction -in progress
+
+1\. After a joint discussion, I provided relevant opinions on animal interaction, and will be settled on the interaction model.
+
+2h15min
 
 **_April 29 - May 18_**
 
@@ -26,7 +30,7 @@ Focus Page: countup page
 
 4.5h
 
-signed by:Yukun Su
+signed by:Yukun Su, Yutong Wang, Yunfei Shang, Zijin Wu, Shaoyi Zong
 
 **_April 15 - April 28_**
 
