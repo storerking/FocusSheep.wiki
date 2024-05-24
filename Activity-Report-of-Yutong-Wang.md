@@ -1,6 +1,6 @@
 **_May 19 - June 9_**
 
-Issue: Bugs in the Animal death function
+Issue: Bugs in the Animal death function ---- Now fixed
 
 1.I completed the Feedback system
 
