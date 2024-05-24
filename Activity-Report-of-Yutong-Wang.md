@@ -1,3 +1,15 @@
+**_May 19 - June 9_**
+
+Issue: No issues to report!
+
+1.I completed the Feedback system
+
+2h
+
+2.I reviewed and move the ISSUE "Coutup Life cycle"  and moved it to Done on May 27,2024@10:22pm
+
+3.I 
+
 **_April 29 - May 18_**
 
 Issue: The achievement system has a weird bug. Once an achievement is unlocked, the console table can print the rignt time_ach list, but in the database the value isn't changed.
