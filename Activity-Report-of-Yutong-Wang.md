@@ -1,14 +1,20 @@
 **_May 19 - June 9_**
 
-Issue: No issues to report!
+Issue: Bugs in the Animal death function
 
 1.I completed the Feedback system
 
 2h
 
-2.I reviewed and move the ISSUE "Coutup Life cycle"  and moved it to Done on May 27,2024@10:22pm
+2.I added all of our group members' name to our program
 
-3.I 
+3min
+
+3.I integrated all the functions together and tested the overall performance, checked whether the codes obey the acceptance criteria and defination of done. Then I found that the 'Animal death' may trigger bugs that reduce the animal number even when the number \< 5 when I tested it on my phone. But on the computer, this hadn't happen before.
+
+4h35min
+
+4.I reviewed and move the ISSUE "Coutup Life cycle" and moved it to Done on May 27,2024@10:22pm
 
 **_April 29 - May 18_**
 
@@ -74,7 +80,7 @@ Focus Mode - onHide Improve - Review
 
 15.I revied and moved the ISSUE "Lotto Page--2" and moved it to Done on May 15,2024@22:30pm.
 
-Signed by: Ye Wang，Yukun su
+Signed by: Ye Wang，Yukun su, Yunfei Shang, Shaoyi Zong, Zijin Wu
 
 **_April 15 - April 28_**
 
