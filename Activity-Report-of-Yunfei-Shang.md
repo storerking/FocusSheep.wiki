@@ -1,10 +1,20 @@
+**_May 19 - June 9_**
+
+issues:No issues to report
+
+1.Set the screen to stay on to resolve the problem of black screen timing interruption. It cost me 2 hours.
+
+2.Improve the lifecycle function of the count up page. It cost me 1.5 hours.
+
+3.Programing the achievement page. It cost me 2 hours.
+
 **_April 29 - May 18_**
 
 issues:No issues to report
 
-1.correct some bugs in our programs, try to solve the problem of Interrupt timing when black screen appears. It cost me 4 hours. 2.Develop backend integration for achievement functionality. It cost me 4 hours.
+1.correct some bugs in our programs, try to solve the problem of Interrupt timing when black screen appears. It cost me 4 hours.
 
-Signed by: Shaoyi Zong
+2.Develop backend integration for achievement functionality. It cost me 4 hours.
 
 **_April 15 - April 28_**
 
