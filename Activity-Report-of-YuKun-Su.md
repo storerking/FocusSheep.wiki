@@ -12,7 +12,7 @@ A lottery interface has been created where you can use the coins you focus on to
 
 Participated in the production of the demo video
 
-Signed by：Yutong Wang
+Signed by：Yutong Wang,Shaoyi Zong
 
 **_April 15 - April 28_**
 
