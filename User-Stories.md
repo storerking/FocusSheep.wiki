@@ -148,7 +148,7 @@ Acceptance Criteria:
 
 \-Achievements should include both easily unlockable and challenging ones.
 
-**Size: M MUST**
+**Size: M COULD**
 
 **_Animal System_**
 
