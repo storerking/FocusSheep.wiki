@@ -62,7 +62,7 @@ Focus Mode - onHide Improve - Review
 
 15.I revied and moved the ISSUE "Lotto Page--2" and moved it to Done on May 15,2024@22:30pm.
 
-Signed by: Ye Wang
+Signed by: Ye Wang，Yukun su
 
 **_April 15 - April 28_**
 
