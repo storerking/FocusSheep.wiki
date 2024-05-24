@@ -6,11 +6,24 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_PS: We have trouble in adding images, so we use the URL instead_**
 
-**_April 29 - May 18_**
+**_May 19 - June 6_**
 
 **_velocity:_**
 
 **_burndown chart:_**
+
+| Metrics | Group Feeling |
+|---------|---------------|
+| Team work |  |
+| Initiative |  |
+| Communication |  |
+| Collaboration |  |
+
+**_April 29 - May 18_**
+
+**_velocity:_**
+
+**_burndown chart:_**https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/blob/development/f237191764c7b0e4ea29c98bab9adf7.png?ref_type=heads
 
 | Metrics | Group Feelings |
 |---------|----------------|
