@@ -1,4 +1,4 @@
-**May 19 - June 9**
+**_May 19 - June 9_**
 
 **_April 29 - May 18_**
 
