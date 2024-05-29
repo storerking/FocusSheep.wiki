@@ -1,6 +1,6 @@
 **_May 19 - June 9_**
 
-Issue: Bugs in the Animal death function ---- Now fixed
+Issue: Bugs in the Animal death function ---- Now solved
 
 1.I completed the Feedback system
 
@@ -16,9 +16,19 @@ Issue: Bugs in the Animal death function ---- Now fixed
 
 4.I reviewed and move the ISSUE "Coutup Life cycle" and moved it to Done on May 27,2024@10:22pm
 
+5.I upgraded the loading page, adding our group member and our school logo
+
+5min
+
+6.I reviewed and moved the ISSUE "Achievement Bug" to Done on May 29,2024@7:57pm
+
+7.I reviewed and moved the ISSUE "Store Optimize" to Done on May 29,2024@8:10pm
+
+8.I reviewed and moved the ISSUE "Animal interaction" to Done on May 29,2024@8:37pm
+
 **_April 29 - May 18_**
 
-Issue: The achievement system has a weird bug. Once an achievement is unlocked, the console table can print the rignt time_ach list, but in the database the value isn't changed.
+Issue: The achievement system has a weird bug. Once an achievement is unlocked, the console table can print the rignt time_ach list, but in the database the value isn't changed. -----Now solved
 
 1.We finished our MVP video.
 
