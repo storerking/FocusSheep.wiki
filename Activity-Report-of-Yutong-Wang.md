@@ -28,6 +28,12 @@ Issue: Bugs in the Animal death function ---- Now solved
 
 9.I reviewed and moved the ISSUE "Lotto Page--3" to Done on May 30,2024@11:38am
 
+10.I modified the reward magnification by multiplying the weight of normal animals
+
+30min
+
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/73
+
 **_April 29 - May 18_**
 
 Issue: The achievement system has a weird bug. Once an achievement is unlocked, the console table can print the rignt time_ach list, but in the database the value isn't changed. -----Now solved
