@@ -26,6 +26,8 @@ Issue: Bugs in the Animal death function ---- Now solved
 
 8.I reviewed and moved the ISSUE "Animal interaction" to Done on May 29,2024@8:37pm
 
+9.I reviewed and moved the ISSUE "Lotto Page--3" to Done on May 30,2024@11:38am
+
 **_April 29 - May 18_**
 
 Issue: The achievement system has a weird bug. Once an achievement is unlocked, the console table can print the rignt time_ach list, but in the database the value isn't changed. -----Now solved
