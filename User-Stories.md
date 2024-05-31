@@ -6,6 +6,8 @@ Acceptance Criteria:
 
 \-I need a swiper-style introduction to the product features.
 
+\-I need a small button and when I click it, a page will show and tell me details about how to use the program.
+
 **Size: S MUST**
 
 **_Login Page_**
@@ -30,7 +32,9 @@ Acceptance Criteria:
 
 \-The page should be connected to other pages.
 
-\-When my data updates, the page should show the new data.\\
+\-When my data updates, the page should show the new data.
+
+\-If possible, I hope there will be more functions add to this page.
 
 **_Size: S MUST_**
 
@@ -61,18 +65,6 @@ Acceptance Criteria:
 \-When I successfully focus, I will get coins as rewards.
 
 **Size: M MUST**
-
-**_Focus Mode Data and Sharing_**
-
-As a user, I want to obtain data about my focus session after it ends and have the option to share it.
-
-Acceptance Criteria:
-
-\-I can see the duration of my focus session and the rewards earned.
-
-\-I can generate a poster to easily share the data.
-
-**Size: M COULD**
 
 **_Store System_**
 
@@ -122,6 +114,18 @@ Acceptance Criteria:
 
 **Size: L SHOULD**
 
+**_Animal Life Cycle_**
+
+As a user, I want to have more vivid animals. Thus, an animal life cycle system is required.
+
+\-Animals should have a value called "mood", when I interact with animals, the mood value will increase.
+
+\-Mood values may reduce according to time or other things, when the mood values go down to 0, an animal dies.
+
+\-When a certain kind of animal reaches the limited number, one animal of that species will die if I fail to focus.
+
+**Size: L MUST**
+
 **_Friend's ranking_**
 
 As a user, I want to be able to view ranking lists
@@ -159,8 +163,6 @@ Acceptance Criteria:
 \-I can quickly find animals based on different categories.
 
 \-I can see the introduction of every animal
-
-\-Each animal should have its life cycle
 
 **Size: M MUST**
 
