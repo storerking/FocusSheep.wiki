@@ -24,7 +24,7 @@
 
 1. Daily meeting at 10:30 pm, discussing the tasks completed by each person each day and their goals for the next day
 2. Weekly meeting every Saturday evening at 9:00 PM, review the tasks completed this week, and develop tasks for next week (overall and individual tasks)
-3. Every day evert group member should spear at least one hour to study knowledge about the development of wechat miniprogram
+3. _~~Every day every group member should spend at least one hour on study knowledge about the development of wechat miniprogram~~ (Now this is not a must because we've finished learning the overall knowledge. Instead, you should learn when you have trouble using some functions or something alike)_
 
 Group Member:
 
