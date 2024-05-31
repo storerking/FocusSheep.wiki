@@ -28,6 +28,8 @@ Issue: Bugs in the Animal death function ---- Now solved
 
 9.I reviewed and moved the ISSUE "Lotto Page--3" to Done on May 30,2024@11:38am
 
+Focus Mode - Reward magnification - Done
+
 10.I modified the reward magnification by multiplying the weight of normal animals
 
 30min
