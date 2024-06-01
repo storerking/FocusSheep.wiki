@@ -36,6 +36,12 @@ Focus Mode - Reward magnification - Done
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/73
 
+11.I reviewed and moved the ISSUE "Animal mood backend" to Done on June 1,2024@14:30:pm
+
+12.I reviewed and moved the ISSUE "Help page&User guidance" to Done on June 1,2024@3:37pm
+
+13.I reviewed and moved the ISSUE "Integration test--3" to Done on June 1,2024@4:34pm
+
 **_April 29 - May 18_**
 
 Issue: The achievement system has a weird bug. Once an achievement is unlocked, the console table can print the rignt time_ach list, but in the database the value isn't changed. -----Now solved
