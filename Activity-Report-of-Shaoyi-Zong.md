@@ -19,11 +19,11 @@ I made changes to the background of the focus page, made adjustments to the layo
 
 Time: 150 min
 
-I wrote a function that will kill one of the farm animals with more than 5 animals if the user fails to focus. The purpose of this function is to motivate the user to stay focused and not give up easily. 
+2.I wrote a function that will kill one of the farm animals with more than 5 animals if the user fails to focus. The purpose of this function is to motivate the user to stay focused and not give up easily. 
 
 Time: 200 min
 
-Signed by:Yukun Su, Yutong Wang，Ye Wang, Yunfei Shang, Zijin Wu
+Signed by:Yukun Su,Yutong Wang,Ye Wang, Yunfei Shang, Zijin Wu
 
 **_April 15 - April 28_**
 
@@ -31,7 +31,7 @@ issues:This cloud function can't interface with our theme code I wrote the cloud
 
 Time:350min
 
-1.I completed the ppt production of team mvp.
+1.I completed the ppt production of team mvp.I selected the ppt template and made the initial ppt. After Yutong Wang gave suggestions for modification, I timely modified and improved the final version of ppt.
 
 Time:200min
 
