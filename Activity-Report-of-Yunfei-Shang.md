@@ -10,7 +10,7 @@ issues:No issues to report
 
 4. Update the achievement page. If users don't finish the achievement, the state of the achievement will be unlocked. And if they finish the achievements, they can get a voucher. This work cost me about 4 hours.
 
-Signed by:
+Signed by:Shaoyi Zong
 
 **_April 29 - May 18_**
 
