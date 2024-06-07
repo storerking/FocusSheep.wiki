@@ -6,7 +6,9 @@ issues:No issues to report
 
 2.Improve the lifecycle function of the count up page. It cost me 1.5 hours.
 
-3.Programing the achievement page. It cost me 2 hours.
+3.Programing the judgement of the time, animal and coin achievement. If users reach the standard, our program will upadate the database and appear a pop-up notification to tell users the achievement which they have finish. This work cost me about 8 hours.
+
+4. Update the achievement page. If users don't finish the achievement, the state of the achievement will be unlocked. And if they finish the achievements, they can get a voucher. This work cost me about 4 hours.
 
 Signed by:
 
