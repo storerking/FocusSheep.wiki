@@ -2,6 +2,14 @@
 
 Issue: No issues to report!
 
+1.I wrote the animal emotion update function, which can update the animal emotion value in the user database every time the user logs in or enters the farm page again.
+
+Time: 340 min
+
+2.
+
+Signed by:
+
 **_April 29 - May 18_**
 
 Issue: No issues to report!
@@ -12,7 +20,7 @@ Time: 150 min
 
 I wrote a function that will kill one of the farm animals with more than 5 animals if the user fails to focus. The purpose of this function is to motivate the user to stay focused and not give up easily. Time: 200 min
 
-signed by:Yukun Su, Yutong Wang，Ye Wang, Yunfei Shang, Zijin Wu
+Signed by:Yukun Su, Yutong Wang，Ye Wang, Yunfei Shang, Zijin Wu
 
 **_April 15 - April 28_**
 
