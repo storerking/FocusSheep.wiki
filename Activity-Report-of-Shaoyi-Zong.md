@@ -24,6 +24,8 @@ Time:350min
 
 Time:200min
 
+2.I wrote a cloud function that increases or decreases the number of coins,but it was eventually abandoned because it wasn't wasteful to use the cloud function for this simple purpose.
+
 Signed by:Zijin Wu, Yunfei Shang, Yutong Wang， Ye Wang，Yukun su
 
 **_April 1 - April 14_**
