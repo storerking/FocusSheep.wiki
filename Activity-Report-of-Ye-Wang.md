@@ -8,6 +8,21 @@ Freshness of farm - Animal interaction -in progress
 
 2h15min
 
+Focus page-help page
+
+2\.I have added a help button in the lower left corner of the focus page. When users click it, they will jump to the help page. I have written important information of all pages in the help page so that users can better solve problems when they encounter difficulties
+
+1h
+
+3.Again, I looked for ICONS that better matched the various functions of our mini program to make the whole mini program look more coordinated.
+
+30m
+
+4.I've redesigned our bootstrap page to update the new and improved features we've added since mvp.
+
+30m
+
+
 **_April 29 - May 18_**
 
 issue: no issue to report
