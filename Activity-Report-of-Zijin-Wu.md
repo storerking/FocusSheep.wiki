@@ -20,7 +20,7 @@ time : 1h
 
 time : 6h
 
-Signed by: Ye Wang,Yukun su, Yufei Shang
+Signed by: Ye Wang,Yukun su, Yufei Shang,Shaoyi Zong
 
 **_April 15 - April 28_**
 
