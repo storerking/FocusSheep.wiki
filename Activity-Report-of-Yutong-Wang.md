@@ -1,7 +1,8 @@
 **_May 19 - June 9_**
 
 Issue: Bugs in the Animal death function ---- Now solved
-
+Issue: Bugs in the countup -- Now solved
+Issue: Bugs in the achievement frontend --- Now solvedIssue
 1.I completed the Feedback system
 
 2h
@@ -47,6 +48,21 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 17.I called the cloud functions which have been written by me in the index.js for the sake of anti-cheat consideration
 30min
 18.I reviewed and moved the ISSUE "Frontend modify" to Done on June 6,2024@10:43pm
+19.I reviewed and moved the ISSUE "Animal interaction--2" to Done on June 8,2024@5:02pm
+20.I reviewed and moved the ISSUE "Achievement frontend bug" to Done on June 8,2024@5:23pm
+21.I updated the new uer guidance poster created by ye wang
+5min
+22.I wrote the README of our project based on our functions and developing environment
+45min
+23.I selected the final icons of the whole project and changed them one by one
+4h
+24.I reviewed and moved the ISSUE "Countup bug" to Done on June 8,2024@6:52pm
+25.I reviewed and moved the ISSUE "User guidance--2" to Done on June 8,2024@6:55pm
+26.I conducted our final integration test after every bugs we've found out have been solved, no new bugs found!
+3h47min
+27.I prepared all the materials and codes and send our final program into the wechat miniprogram review platform.
+2h25min
+Signed by:
 **_April 29 - May 18_**
 
 Issue: The achievement system has a weird bug. Once an achievement is unlocked, the console table can print the rignt time_ach list, but in the database the value isn't changed. -----Now solved
