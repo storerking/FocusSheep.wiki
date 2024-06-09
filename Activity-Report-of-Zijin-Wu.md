@@ -2,7 +2,19 @@
 
 issues:No issue to report!
 
+1.I have integrated all the front-end functions of the _'farm'_ page with the backend database, so that when the number of items such as animals, coins, and exchange vouchers changes during front-end operations, the backend data can be correspondingly changed. I have improved the backend part of the 'feeding' function to increase the emotional value of animals during this period.
 
+time : 3h
+
+2.I have improved the relevant functions of the _'store'_ interface and fixed the bugs to make it run more smoothly.
+
+time : 1h30mins
+
+3.I have adjusted the wxss code for the user's _'initial login'_ interface, _'lottery'_ interface, _'achievement'_ interface, _'probability details'_ interface, and _'rank'_ interface to enhance their appearance. I have modified the WXML code in the _'achievement'_ interface to make its structure more concise.
+
+time : 3h
+
+Signed by:
 
 **_April 29 - May 18_**
 
