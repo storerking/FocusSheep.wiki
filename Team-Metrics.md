@@ -8,9 +8,9 @@ link： [User Stories · Wiki · CI102-103_SP24_LZ_SB_G4 / Sheep and Time · Git
 
 **_May 19 - June 6_**
 
-**_velocity:_**
+**_velocity:_**https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/sp6.png?sign=1930266fa46677439eb957babef0b46f&t=1717920419
 
-**_burndown chart:_**
+**_burndown chart:_**https://636c-cloud1-6gdwzwq5aeeee424-1324612360.tcb.qcloud.la/sp.png?sign=ba4c8fa6a17d3d12c809e0e4fec03d10&t=1717920388
 
 | Metrics | Group Feeling |
 |---------|---------------|
