@@ -6,7 +6,9 @@ Issue: No issues to report!
 
 Time: 340 min
 
-2.
+2.I finished the ppt of team report
+
+Time: 130 min
 
 Signed by:
 
