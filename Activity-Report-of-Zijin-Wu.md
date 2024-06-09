@@ -14,7 +14,7 @@ time : 1h30mins
 
 time : 3h
 
-Signed by:
+Signed by: Ye Wang
 
 **_April 29 - May 18_**
 
