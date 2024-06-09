@@ -22,6 +22,7 @@ Focus page-help page
 
 30m
 
+signed by:
 
 **_April 29 - May 18_**
 
