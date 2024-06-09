@@ -10,7 +10,7 @@ Freshness of farm - Animal interaction -in progress
 
 Focus page-help page
 
-2\.I have added a help button in the lower left corner of the focus page. When users click it, they will jump to the help page. I have written important information of all pages in the help page so that users can better solve problems when they encounter difficulties
+2.I have added a help button in the lower left corner of the focus page. When users click it, they will jump to the help page. I have written important information of all pages in the help page so that users can better solve problems when they encounter difficulties
 
 1h
 
@@ -22,7 +22,7 @@ Focus page-help page
 
 30m
 
-Signed by:Zijin Wu
+Signed by:Zijin Wu, Yutong Wang
 
 **_April 29 - May 18_**
 
