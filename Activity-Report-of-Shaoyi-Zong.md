@@ -14,18 +14,17 @@ Time: 150 min
 
 Time: 130 min
 
-Signed by:Zijin Wu, Ye Wang
+Signed by:Zijin Wu, Ye Wang,Yutong Wang
 
 **_April 29 - May 18_**
 
 Issue: No issues to report!
 
-1.I completed the beautification of the countdown page and the text beautification of the timing interface.
-I made changes to the background of the focus page, made adjustments to the layout of the focus page and some text beautification
+1.I completed the beautification of the countdown page and the text beautification of the timing interface. I made changes to the background of the focus page, made adjustments to the layout of the focus page and some text beautification
 
 Time: 150 min
 
-2.I wrote a function that will kill one of the farm animals with more than 5 animals if the user fails to focus. The purpose of this function is to motivate the user to stay focused and not give up easily. 
+2.I wrote a function that will kill one of the farm animals with more than 5 animals if the user fails to focus. The purpose of this function is to motivate the user to stay focused and not give up easily.
 
 Time: 200 min
 
@@ -55,7 +54,7 @@ Time:230min
 
 2.Yutong Wang and I completed the docking work between the user login information access interface and the overall mini program.The problem that the avatar could not be obtained from the integration of the user information page was caused by the inconsistency of the version, which has been solved.
 
-Time:50min 
+Time:50min
 
 3.I reviewed Loading progress bar and remove it to done.
 
