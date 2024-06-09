@@ -6,7 +6,11 @@ Issue: No issues to report!
 
 Time: 340 min
 
-2.I finished the ppt of team report
+2.I completed the docking between the animal emotion update function and the kill animal and buy animal functions. Whenever the number of animals corresponding to the user changes from 0, the corresponding animal emotion will be reset or reset.
+
+Time: 150 min
+
+3.I designed and finished the ppt of team report.I selected the ppt and made the final ppt.
 
 Time: 130 min
 
@@ -65,7 +69,7 @@ Signed by:Yutong Wang, Yunfei Shang,Zijin Wu, Ye wang,Yukun Su, Yufei Shang
 
 Issue: No issues to report!
 
-1.I studied the knowledge about Wechat small program development of back-end for development of the database in the future.
+1.I studied the knowledge about Wechat small program development of back-end for development of the database in the future.Mainly learned how to operate and update the database, and how to use the front-end interface to manipulate data.
 
 Time: 550 min
 
