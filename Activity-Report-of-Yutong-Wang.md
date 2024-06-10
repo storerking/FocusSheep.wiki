@@ -1,9 +1,8 @@
 **_May 19 - June 9_**
 
-Issue: Bugs in the Animal death function ---- Now solved
-Issue: Bugs in the countup -- Now solved
-Issue: Bugs in the achievement frontend --- Now solvedIssue
-1.I completed the Feedback system
+Issue: Bugs in the Animal death function ---- Now solved Issue: Bugs in the countup -- Now solved Issue: Bugs in the achievement frontend --- Now solved
+
+Issue 1.I completed the Feedback system
 
 2h
 
@@ -75,10 +74,9 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 25.I reviewed and moved the ISSUE "User guidance--2" to Done on June 8,2024@6:55pm
 
-26.I conducted our final integration test after every bugs we've found out have been solved, no new bugs 
-found!
+26.I conducted our final integration test after every bugs we've found out have been solved, no new bugs found!
 
-3h47min
+5h47min
 
 27.I prepared all the materials and codes and send our final program into the wechat miniprogram review platform.
 
@@ -108,7 +106,7 @@ Achievement System - Achievement Page - Done
 
 3.I modified the front-end layout of the 3 achievement pages
 
-20min
+1h20min
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/57
 
@@ -160,7 +158,7 @@ Focus mode - The Count-up Page - Done
 
 1.I fixed the pop-up problem.
 
-10min
+30min
 
 2.I added a smooth fadein animation to show when loading this page.
 
@@ -222,7 +220,7 @@ Focus Mode&Farm Page&Store System&Achievement System&Login Page - Integration te
 
 2.I have finished the overall integration test which connect both the front-end and back-end and the project run smoothly. All the expected fuctions have been achieved.
 
-30min
+1h45min
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/37
 
@@ -254,15 +252,15 @@ Focus Mode - The "Focus" Page--2 - In Progress
 
 1.I added a pop-up to the page which will only appear when the count-down is finished. The pop-up tell about the count-down period and ask the user whether to continue focusing, which will gain more coins as reward
 
-20min
+30min
 
 2.I added a new page to creat the count-up timer. When the count-down finishes and the user select the "continue focus" button on the pop-up, the new page called "Count-up" will be displayed, the page have a count-up timer with the accuracy in second and a button called "finish focusing". When the "finish focusing" button is clicked, the count-up will finish, and a new pop-up will appear, telling user the count-up period
 
-50min
+1h30min
 
 3.I designed the basic outlook of the "Count-up" page
 
-20min
+1h35min
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/20
 
@@ -270,7 +268,7 @@ Login - The Basic Frame of Login - Done
 
 4.I created the basic frame of the log in page. When the user guidance finishes, this page will show up
 
-25min
+35min
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/35
 
@@ -306,9 +304,11 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 3.I fixed the problem of the count-down timer, now the timer can not be set when the count-down is in progress
 
-20 min
+1h
 
-4.I finished studying the front-end and back0end knowledge of Wechat miniprogram development.
+4.I finished studying the front-end and back-end knowledge of Wechat miniprogram development.
+
+19h
 
 5.I moved the issue "Basic frame" to Done on March 23, 2024 @ 6:00pm
 
