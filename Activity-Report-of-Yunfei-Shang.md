@@ -10,6 +10,8 @@ issues:No issues to report
 
 4. Update the achievement page. If users don't finish the achievement, the state of the achievement will be unlocked. And if they finish the achievements, they can get a voucher. This work cost me about 4 hours.
 
+5.Help other members correct some small bug. It cost me 2 hours.
+
 Signed by:Shaoyi Zong,Zijin Wu, Ye Wang, Yutong Wang
 
 **_April 29 - May 18_**
@@ -42,6 +44,8 @@ issues:No issues to report
 
 8.Complete the charts function in me page. This wok cost me 1.5 hours.
 
+9.Help other members correct some small bug. It cost me 2 hours.
+
 Signed by: Yutong Wang,Zijin Wu,Shaoyi Zong, Ye Wang，Yukun Su
 
 **_April 1 -April 14_**
@@ -64,6 +68,8 @@ issues:No issues to report!
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/11
 
+2.Learn the backend and the design of login page. It cost me 390 minutes.
+
 Signed by: Yutong Wang,Zijin Wu,Shaoyi Zong，Yukun Su, Ye Wang
 
 **_March 17 - March 25_**
@@ -77,5 +83,7 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 2.Finish the me page-2.This page has three pictures to jump to the history, illustrated handbook and achievement pages respectively. It costs me about 180 minutes.
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/11
+
+3.Finish the study of the frontend. It cost me 646 minutes
 
 Signed by: Yutong Wang, Ye Wang,Zijin Wu,Shaoyi Zong，Yukun Su
