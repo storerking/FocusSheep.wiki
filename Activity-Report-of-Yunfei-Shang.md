@@ -68,7 +68,7 @@ issues:No issues to report!
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/11
 
-2.Learn the backend and the design of login page. It cost me 390 minutes.
+2.Learn the the design of login page. It cost me 110 minutes.
 
 Signed by: Yutong Wang,Zijin Wu,Shaoyi Zong，Yukun Su, Ye Wang
 
