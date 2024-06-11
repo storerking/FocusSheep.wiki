@@ -22,6 +22,8 @@ issues:No issues to report
 
 2.Develop backend integration for achievement functionality. It cost me 4 hours.
 
+3.Finish the User privacy agreement. It cost me 1 hour.
+
 Signed by: Yutong Wang, Yukun Su, Shaoyi Zong, Ye Wang, Zijin Wu
 
 **_April 15 - April 28_**
