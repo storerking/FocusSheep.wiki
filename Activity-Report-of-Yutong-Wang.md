@@ -82,7 +82,7 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 2h25min
 
-Signed by:Zijin Wu, Ye Wang
+Signed by:Zijin Wu, Ye Wang, Yunfei Shang,
 
 **_April 29 - May 18_**
 
