@@ -14,7 +14,7 @@ time : 1h30mins
 
 time : 3h
 
-Signed by: Ye Wang,Yutong Wang
+Signed by: Ye Wang,Yutong Wang, Yunfei Shang,
 
 **_April 29 - May 18_**
 
@@ -32,7 +32,7 @@ time : 1h
 
 time : 6h
 
-Signed by: Ye Wang,Yukun su, Yufei Shang,Shaoyi Zong
+Signed by: Ye Wang,Yukun su, Yunfei Shang,Shaoyi Zong
 
 **_April 15 - April 28_**
 
