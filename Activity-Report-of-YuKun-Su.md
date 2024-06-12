@@ -73,12 +73,17 @@ I compiled and implemented the code about user onboarding
 
 link：https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/10
 
+After further learning the WeChat Mini Program, I have a basic understanding of front-end development, and 
+
+I began to learn the front-end and back-end links.10h
+
 Signed by: Yutong Wang,Ye Wang,Zijin Wu,Shaoyi Zong, Yunfei Shang, Yufei Shang
 
 **_March 19 - March 25_**
 
 issue：no issues to report
 
-I completed my studies on WeChat Mini Program development
+Begin to learn to write WeChat Mini Programs and focus on front-end development
+13h
 
 signed by：Shaoyi Zong, Ye Wang, Yunfei Shang,Zijin Wu, Yutong Wang, Yufei Shang
