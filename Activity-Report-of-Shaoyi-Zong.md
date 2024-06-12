@@ -54,7 +54,9 @@ Time:230min
 
 2.Yutong Wang and I completed the docking work between the user login information access interface and the overall mini program.The problem that the avatar could not be obtained from the integration of the user information page was caused by the inconsistency of the version, which has been solved.
 
-Time:50min
+Time:70min
+
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/35
 
 3.I reviewed Loading progress bar and remove it to done.
 
