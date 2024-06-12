@@ -8,11 +8,13 @@ Time: 340 min
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/68
 
-https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/blob/development/CI102-103-Sheep_and_Time/miniprogram/app.js?ref_type=heads
+
 
 2.I completed the docking between the animal emotion update function and the kill animal and buy animal functions. Whenever the number of animals corresponding to the user changes from 0, the corresponding animal emotion will be reset or reset.
 
 Time: 150 min
+
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/blob/development/CI102-103-Sheep_and_Time/miniprogram/app.js?ref_type=heads
 
 3.I designed and finished the ppt of team report.I selected the ppt and made the final ppt.
 
