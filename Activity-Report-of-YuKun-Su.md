@@ -17,7 +17,7 @@ A lottery interface has been created where you can use the coins you focus on to
 
 4h56m
 
-Participated in the production of the demo video
+Participated in the production of the demo video,I participated in the production of the MVP video and introduced the timing page in the demo section.5h
 
 Signed by：Yutong Wang,Shaoyi Zong, Zijin Wu, Ye Wang, Yunfei Shang
 
