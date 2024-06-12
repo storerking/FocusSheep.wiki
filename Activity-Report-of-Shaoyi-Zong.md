@@ -64,7 +64,9 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 4.I was involved in making updates to "MY" page so that non-first-time logged-in users could call up their coin count avatar and name from the database.
 
-Time:90 min
+Time:160 min
+
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/32
 
 Signed by:Yutong Wang, Yunfei Shang,Zijin Wu, Ye wang,Yukun Su, Yufei Shang
 
