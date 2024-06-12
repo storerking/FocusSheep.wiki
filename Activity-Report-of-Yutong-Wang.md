@@ -82,7 +82,17 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 2h25min
 
-Signed by:Zijin Wu, Ye Wang, Yunfei Shang,
+28.I prepared the video ppt and AV script, and moved the ISSUE "final AV script" to Done on 2024,June 12 @10:30am
+
+5h37min
+
+29.I prepared my video speech and the personal takeaway speech
+
+4h29min
+
+30. I reviewed and moved the ISSUE "final takeaway ppt" to Done on 2024, June 12 @10:39am
+
+Signed by:Zijin Wu, Ye Wang, Yunfei Shang, Shaoyi Zong, Yukun Su
 
 **_April 29 - May 18_**
 
