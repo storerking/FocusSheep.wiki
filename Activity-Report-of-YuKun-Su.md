@@ -2,7 +2,10 @@
 
 issues:no issues to report
 
-1.
+1.Participate in the completion of the video PPT 
+1h50m
+2.Finish the script that needs to be read in the video
+1h30min
 
 **_April 29 - May 18_**
 
