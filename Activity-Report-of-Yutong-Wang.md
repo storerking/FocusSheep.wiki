@@ -64,7 +64,7 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 22.I wrote the README of our project based on our functions and developing environment
 
-45min
+1h53min
 
 23.I selected the final icons of the whole project and changed them one by one
 
