@@ -76,6 +76,8 @@ Issue: No issues to report!
 
 Time: 550 min
 
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/36
+
 Signed by: Yutong Wang, Ye Wang, Yunfei Shang,Zijin Wu,Yukun Su, Yufei Shang
 
 **_March 17 - March 25_**
@@ -87,5 +89,7 @@ Issue:No issues to report!
 2.I stdied to pull and submit information from the database.
 
 Time:340 min
+
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/36
 
 Signed by: Yutong Wang, Ye Wang, Zijin Wu,Yukun Su, Yunfei Shang
