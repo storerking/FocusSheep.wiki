@@ -6,6 +6,8 @@ Issue: No issues to report!
 
 Time: 340 min
 
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/68
+
 2.I completed the docking between the animal emotion update function and the kill animal and buy animal functions. Whenever the number of animals corresponding to the user changes from 0, the corresponding animal emotion will be reset or reset.
 
 Time: 150 min
