@@ -84,6 +84,8 @@ Issue:No issues to report!
 
 1.I studied the basic knowledge about Wechat small program development of front-end which to be used for the docking of the front-end and back-end of Wechat small program in the future.
 
+2.I stdied to pull and submit information from the database.
+
 Time:340 min
 
 Signed by: Yutong Wang, Ye Wang, Zijin Wu,Yukun Su, Yunfei Shang
