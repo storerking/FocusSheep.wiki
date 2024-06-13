@@ -13,7 +13,13 @@ issues:no issues to report
 
 **_focus system:_**[Feedback System](https://m3labdatafed.mem.drexel.edu/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/60 "Feedback System")
 
-A lottery interface has been created where you can use the coins you focus on to win prizes
+A lottery interface has been created where you can use the coins you focus on to win prizes,Connect the data base with the lotto page:
+
+Show the total coins of the user.
+
+Give rewards to the user. Add an attribute called voucher in the databse, initialize it with 0.
+
+Show a pop up to inform what the user get in the last lotto draw
 
 4h56m
 
