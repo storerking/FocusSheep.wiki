@@ -20,7 +20,7 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 Time: 130 min
 
-Signed by:Zijin Wu, Ye Wang,Yutong Wang, Yunfei Shang,
+Signed by:Zijin Wu, Ye Wang,Yutong Wang, Yunfei Shang,Yukun Su
 
 **_April 29 - May 18_**
 
