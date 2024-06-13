@@ -22,7 +22,7 @@ Focus page-help page
 
 30m
 
-Signed by:Zijin Wu, Yutong Wang, Yunfei Shang,
+Signed by:Zijin Wu, Yutong Wang, Yunfei Shang,Shaoyi Zong
 
 **_April 29 - May 18_**
 
