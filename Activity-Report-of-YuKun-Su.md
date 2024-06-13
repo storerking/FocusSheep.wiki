@@ -3,9 +3,14 @@
 issues:no issues to report
 
 1.Participate in the completion of the video PPT 
-1h50m
-2.Finish the script that needs to be read in the video
+
+1h50m 
+
+2.Finish the script that needs to be read in the video 
+
 1h30min
+
+Signed by: Yutong Wang, unfei Shang, Shaoyi Zong, Ye Wang, Zijin Wu
 
 **_April 29 - May 18_**
 
@@ -27,8 +32,7 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 Participated in the production of the demo video,I participated in the production of the MVP video and introduced the timing page in the demo section.5h
 
-Modify the magnification of the countdown and countup reward.
-4h
+Modify the magnification of the countdown and countup reward. 4h
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/73
 
@@ -86,7 +90,7 @@ I compiled and implemented the code about user onboarding
 
 link：https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/10
 
-After further learning the WeChat Mini Program, I have a basic understanding of front-end development, and 
+After further learning the WeChat Mini Program, I have a basic understanding of front-end development, and
 
 I began to learn the front-end and back-end links.10h
 
@@ -96,7 +100,6 @@ Signed by: Yutong Wang,Ye Wang,Zijin Wu,Shaoyi Zong, Yunfei Shang, Yufei Shang
 
 issue：no issues to report
 
-Begin to learn to write WeChat Mini Programs and focus on front-end development
-13h
+Begin to learn to write WeChat Mini Programs and focus on front-end development 13h
 
 signed by：Shaoyi Zong, Ye Wang, Yunfei Shang,Zijin Wu, Yutong Wang, Yufei Shang
