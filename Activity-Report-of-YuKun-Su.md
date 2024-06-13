@@ -23,6 +23,8 @@ Show a pop up to inform what the user get in the last lotto draw
 
 4h56m
 
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/67
+
 Participated in the production of the demo video,I participated in the production of the MVP video and introduced the timing page in the demo section.5h
 
 Modify the magnification of the countdown and countup reward.
