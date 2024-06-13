@@ -72,7 +72,7 @@ link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-shee
 
 2.Learn the the design of login page. It cost me 110 minutes.
 
-Signed by: Yutong Wang,Zijin Wu,Shaoyi Zong，Yukun Su, Ye Wang
+Signed by: Yutong Wang,Zijin Wu,Shaoyi Zong，Yukun Su, Ye Wang，Yukun Su
 
 **_March 17 - March 25_**
 
