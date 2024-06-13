@@ -19,6 +19,8 @@ A lottery interface has been created where you can use the coins you focus on to
 
 Participated in the production of the demo video,I participated in the production of the MVP video and introduced the timing page in the demo section.5h
 
+link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/issues/73
+
 Signed by：Yutong Wang,Shaoyi Zong, Zijin Wu, Ye Wang, Yunfei Shang
 
 **_April 15 - April 28_**
