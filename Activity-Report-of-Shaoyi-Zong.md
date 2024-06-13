@@ -16,7 +16,8 @@ Time: 150 min
 
 link:https://m3labdatafed.mem.drexel.edu:8080/ci102-103_sp24_lz_sb_g4/focus-sheep/-/blob/development/CI102-103-Sheep_and_Time/miniprogram/app.js?ref_type=heads
 
-3.I designed and finished the ppt of team report.I selected the ppt and made the final ppt.
+3.I designed and finished the ppt of team report.I selected the ppt and made the final ppt.I was responsible for the design and production of PPT. During the design phase, I fully considered the topic and content of the report, as well as the suggestions of the team members.During the production process, I carefully screened the materials provided by the team members and integrated them into the PPT. In terms of content, ensure the accuracy and completeness of information.In the final stage of PPT production, I carried out a comprehensive inspection and optimization.
+
 
 Time: 130 min
 
